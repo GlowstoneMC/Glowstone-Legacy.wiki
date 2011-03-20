@@ -7,7 +7,7 @@ Probably a lot of package changing and class moving-around would be good to make
 <tr><th colspan="2">Package org.bukkit</th></tr>
 <tr><td>BlockChangeDelegate</td><td></td></tr>
 <tr><td>Chunk</td><td>net.lightstone.model.Chunk (unadapted)</td></tr>
-<tr><td>Server</td><td></td>net.lightstone.Server (unadapted)</tr>
+<tr><td>Server</td><td>net.lightstone.Server (unadapted)</td></tr>
 <tr><td>World</td><td>net.lightstone.world.World (unadapted)</td></tr>
 <tr><th colspan="2">Package org.bukkit.block (unadapted)</th></tr>
 <tr><td>Block</td><td></td></tr>
