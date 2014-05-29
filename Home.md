@@ -1,3 +1,7 @@
-Welcome to the Glowstone wiki! This fork of Lightstone is designed to bring in [Bukkit](http://github.com/Bukkit/) support.
+Welcome to the Glowstone wiki! Glowstone is a lightweight, from scratch, open source
+[Minecraft](http://minecraft.net) server written in Java that supports plugins
+written for the [Bukkit](http://bukkit.org) API.
 
-More documentation is coming soon - in the meantime, see [[Discussion Points]] and [[Class Comparison]].
+More documentation is coming soon, hopefully!
+
+In the meantime, visit our IRC at `#glowstone` on `irc.esper.net`.
