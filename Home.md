@@ -4,4 +4,6 @@ written for the [Bukkit](http://bukkit.org) API.
 
 More documentation is coming soon, hopefully!
 
+Installation: https://github.com/SpaceManiac/Glowstone/wiki/Installation
+
 In the meantime, visit our IRC at `#glowstone` on `irc.esper.net`.
