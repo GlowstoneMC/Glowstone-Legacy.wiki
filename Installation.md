@@ -11,7 +11,7 @@ Installing Glowstone is as easy as installing any other server software.
 <br /> 
 `@echo off`
 <br /> 
-`java -Xms512M -Xmx1536M -XX:MaxPermSize=128M -jar spigot.jar`
+`java -Xms512M -Xmx1536M -XX:MaxPermSize=128M -jar glowstone.jar`
 <br /> 
 `pause`
 5. Double click your start.bat file.
