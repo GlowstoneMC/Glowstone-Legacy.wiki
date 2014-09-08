@@ -14,6 +14,7 @@ This page documents code style guidelines. For general contributing guidelines, 
 * All files must end with a new line.
 
 Javadoc guidelines (not completely strict):
+* `@Override` methods should not have docs. They inherit their parent's docs.
 * Public and protected methods on public classes should have docs.
 * Private methods should have docs when their function is non-obvious.
 * Public classes except protocol internals should have docs.
