@@ -1,19 +1,51 @@
-# Glowstone Installation:
+# Glowstone Installation
 
 Installing Glowstone is as easy as installing any other server software.
 
-## Installation:
-### Windows:
+## Installation
+### Windows
 
-1. Install Java 7 or higher (java.com).
+1. Install Java 7 or higher if you don't have it already from [here](https://www.java.com/en/download/). (verify Java is installed by running 'java -version' (without the quotes) in the Command Prompt.
 2. Download the latest build of [Glowstone](http://ci.chrisgward.com/job/Glowstone/lastBuild/).
-3. Move the JAR to a new folder (dedicated to Glowstone).
+3. Move the JAR file to a new folder dedicated to Glowstone.
 4. Rename the JAR file to glowstone.jar
-5. Create a new start script (start.bat) to launch the JAR.
-<br /> 
-`@echo off`
-<br /> 
-`java -Xms512M -Xmx1536M -XX:MaxPermSize=128M -jar glowstone.jar`
-<br /> 
-`pause`
-6. Double click your start.bat file.
+5. Using a text editor like Notepad, create a new start script (start.bat) to launch the JAR:  
+`@echo off`  
+`java -Xms512M -Xmx1536M -XX:MaxPermSize=128M -jar glowstone.jar`  
+`pause`  
+6. Double click the start.bat file.
+
+### Linux
+
+1. Install Java 7 or higher if you don't have it already ([Ubuntu/apt-get](https://help.ubuntu.com/community/Java), [CentOS/yum](http://stackoverflow.com/a/20901970), [Arch/pacman](https://wiki.archlinux.org/index.php/Java)). (verify Java is installed by running 'java -version' (without the quotes) in the Terminal.)
+2. Download the latest build of [Glowstone](http://ci.chrisgward.com/job/Glowstone/lastBuild/).
+3. Move the JAR file to a new folder dedicated to Glowstone.
+4. Rename the JAR file to glowstone.jar
+5. Create a new start script (start.sh) to launch the JAR:  
+`#!/bin/sh`  
+`java -Xms512M -Xmx1536M -XX:MaxPermSize=128M -jar spigot.jar`  
+6. Open terminal, go to your Glowstone folder and enter this command to give the script execute permissions:  
+`chmod +x start.sh`  
+7. Enter this command in the terminal to start the server:  
+`./start.sh`
+
+### Mac OS
+1. Install Java 7 or higher if you don't have it already from [here](https://www.java.com/en/download/). (verify Java is installed by running 'java -version' (without the quotes) in the Terminal.)
+2. Download the latest build of [Glowstone](http://ci.chrisgward.com/job/Glowstone/lastBuild/).
+3. Move the JAR file to a new folder dedicated to Glowstone.
+4. Rename the JAR file to glowstone.jar
+5. Create a new start script (start.sh) to launch the JAR: 
+`#!/bin/sh`  
+`java -Xms512M -Xmx1536M -XX:MaxPermSize=128M -jar spigot.jar`  
+6. Open terminal and **type** (not enter) this command to give the script execute permissions:  
+`chmod a+x` 
+7. Drag start.sh into the Terminal window. Confirm there is a space between chmod a+x and the start.sh path.
+8. Double click the start.sh file.
+
+## After thoughts
+If you can't access your server from your IP, make sure you have port forwarded or used a UPnP port mapper to allow incoming connections to your server. For server issues, [create an issue](https://github.com/SpaceManiac/Glowstone/issues/new) on Github.
+
+By default, all configuration files are in the config folder of your Glowstone directory.
+
+## Plugins
+Most Bukkit plugins will work on Glowstone. Only plugins that use CraftBukkit or Minecraft code will not work, unless they are designed to fail gracefully. [Read more](https://github.com/SpaceManiac/Glowstone/wiki/Plugin-Compatibility).
