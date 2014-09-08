@@ -15,14 +15,14 @@ working
 
 ***
 
-1. Essentials - Working
-2. **Skript** - Loads but does not work right  
+* Essentials - Working
+* **Skript** - Loads but does not work right  
 Workaround: Use [Parchment instead](http://dev.bukkit.org/bukkit-plugins/parchment/).
-3. _GroupManager_ - Works with workaround, does not support prefixes  
+* _GroupManager_ - Works with workaround, does not support prefixes  
 Workaround: create a server.properties in the server root with 'level-name' set to your default world
-4. MultiverseCore - Working
-5. Parchment - Working
-6. WorldEdit - Working
-7. **AuthMe** - Crashes
-8. **WorldGuard** - Crashes
-9. **ChatGuard** - Crashes
+* MultiverseCore - Working
+* Parchment - Working
+* WorldEdit - Working
+* **AuthMe** - Crashes
+* **WorldGuard** - Crashes
+* **ChatGuard** - Crashes
