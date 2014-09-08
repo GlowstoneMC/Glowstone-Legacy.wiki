@@ -1,6 +1,7 @@
 Welcome to the Glowstone wiki! Glowstone is a lightweight, from scratch, open source
 [Minecraft](http://minecraft.net) server written in Java that supports plugins
-written for the [Bukkit](http://bukkit.org) API.
+written for the [Bukkit](http://bukkit.org) API.  
+[Learn more](https://github.com/SpaceManiac/Glowstone/blob/master/README.md) about Glowstone.
 
 More documentation is coming soon, hopefully! Feel free to contribute!
 
