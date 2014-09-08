@@ -1,14 +1,14 @@
 # Glowstone Installation
 
 Installing Glowstone is as easy as installing any other server software.
-
+If you drop it in your current server folder, it will automatically migrate most settings to Glowstone.
 
 ## Installation
 ### Windows
 
 1. Install Java 7 or higher if you don't have it already from [here](https://www.java.com/en/download/). (verify Java is installed by running 'java -version' (without the quotes) in the Command Prompt.
 2. Download the latest build of [Glowstone](http://ci.chrisgward.com/job/Glowstone/lastBuild/).
-3. Move the JAR file to a new folder dedicated to Glowstone.
+3. Move the JAR file to your Glowstone folder.
 4. Rename the JAR file to glowstone.jar
 5. Using a text editor like Notepad, create a new start script (start.bat) to launch the JAR:  
 `@echo off`  
@@ -20,7 +20,7 @@ Installing Glowstone is as easy as installing any other server software.
 
 1. Install Java 7 or higher if you don't have it already ([Ubuntu/apt-get](https://help.ubuntu.com/community/Java), [CentOS/yum](http://stackoverflow.com/a/20901970), [Arch/pacman](https://wiki.archlinux.org/index.php/Java)). (verify Java is installed by running 'java -version' (without the quotes) in the Terminal.)
 2. Download the latest build of [Glowstone](http://ci.chrisgward.com/job/Glowstone/lastBuild/).
-3. Move the JAR file to a new folder dedicated to Glowstone.
+3. Move the JAR file to your Glowstone folder.
 4. Rename the JAR file to glowstone.jar
 5. Create a new start script (start.sh) to launch the JAR:  
 `#!/bin/sh`  
@@ -33,7 +33,7 @@ Installing Glowstone is as easy as installing any other server software.
 ### Mac OS
 1. Install Java 7 or higher if you don't have it already from [here](https://www.java.com/en/download/). (verify Java is installed by running 'java -version' (without the quotes) in the Terminal.)
 2. Download the latest build of [Glowstone](http://ci.chrisgward.com/job/Glowstone/lastBuild/).
-3. Move the JAR file to a new folder dedicated to Glowstone.
+3. Move the JAR file to your Glowstone folder.
 4. Rename the JAR file to glowstone.jar
 5. Create a new start script (start.sh) to launch the JAR:  
 `#!/bin/sh`  
