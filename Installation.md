@@ -34,7 +34,7 @@ Installing Glowstone is as easy as installing any other server software.
 2. Download the latest build of [Glowstone](http://ci.chrisgward.com/job/Glowstone/lastBuild/).
 3. Move the JAR file to a new folder dedicated to Glowstone.
 4. Rename the JAR file to glowstone.jar
-5. Create a new start script (start.sh) to launch the JAR: 
+5. Create a new start script (start.sh) to launch the JAR:  
 `#!/bin/sh`  
 `java -Xms512M -Xmx1536M -XX:MaxPermSize=128M -jar spigot.jar`  
 6. Open terminal and **type** (not enter) this command to give the script execute permissions:  
