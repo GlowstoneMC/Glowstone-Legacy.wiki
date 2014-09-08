@@ -1,6 +1,6 @@
 This page documents code style guidelines. For general contributing guidelines, see [CONTRIBUTING.md](https://github.com/SpaceManiac/Glowstone/blob/master/CONTRIBUTING.md).
 
-* Generally, follow [Oracle](http://www.oracle.com/technetwork/java/javase/documentation/codeconvtoc-136057.html)'s formatting standards ([alt link]((http://www.oracle.com/technetwork/java/codeconventions-150003.pdf))).
+* Generally, follow [Oracle](http://www.oracle.com/technetwork/java/javase/documentation/codeconvtoc-136057.html)'s formatting standards ([alt link](http://www.oracle.com/technetwork/java/codeconventions-150003.pdf)).
 * No tabs - use 4 spaces instead.
 * All submitted code must follow [Java Conventions].
 * The indentation should solely consist of 4 spaces instead of tabs.
