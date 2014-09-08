@@ -1,7 +1,7 @@
 # Glowstone Installation
 
 Installing Glowstone is as easy as installing any other server software.
-[Learn more](https://github.com/SpaceManiac/Glowstone/blob/master/README.md) about Glowstone.
+
 
 ## Installation
 ### Windows
