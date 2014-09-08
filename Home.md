@@ -11,8 +11,6 @@ In the meantime, visit our IRC at `#glowstone` on `irc.esper.net`.
 * [Installation](https://github.com/SpaceManiac/Glowstone/wiki/Installation)
 * [Plugin Compatibility](https://github.com/SpaceManiac/Glowstone/wiki/Plugin-Compatibility)  
 
-***
-
 ## Using Glowstone
 * [Configuration guide](https://github.com/SpaceManiac/Glowstone/wiki/Configuration-Guide)
 
@@ -20,8 +18,6 @@ In the meantime, visit our IRC at `#glowstone` on `irc.esper.net`.
 * [Download](http://ci.chrisgward.com/job/Glowstone/)
 * [Changelog](https://github.com/SpaceManiac/Glowstone/commits/master)
 * [Plugins](http://plugins.bukkit.org/)
-
-***
 
 ## Developers
 * [Contibuting](https://github.com/SpaceManiac/Glowstone/blob/master/CONTRIBUTING.md) _coming soon_
