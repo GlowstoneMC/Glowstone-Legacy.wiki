@@ -8,6 +8,12 @@ More documentation is coming soon, hopefully! Feel free to contribute!
 In the meantime, visit our IRC at `#glowstone` on `irc.esper.net`.
 
 ## Getting Started
-* [Installation]( https://github.com/SpaceManiac/Glowstone/wiki/Installation)
+* [Installation](https://github.com/SpaceManiac/Glowstone/wiki/Installation)
 * [Plugin Compatibility](https://github.com/SpaceManiac/Glowstone/wiki/Plugin-Compatibility)
+## Using Glowstone
+* [Configuration guide](https://github.com/SpaceManiac/Glowstone/wiki/Configuration-Guide)
+## Developers
+* [Contibuting](https://github.com/SpaceManiac/Glowstone/blob/master/CONTRIBUTING.md) _coming soon_
+* [Code Style](https://github.com/SpaceManiac/Glowstone/wiki/Code-Style)
+* [PR Handling](https://github.com/SpaceManiac/Glowstone/wiki/PR-Handling)
 
