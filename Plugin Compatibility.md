@@ -23,3 +23,6 @@ Workaround: create a server.properties in the server root with 'level-name' set 
 4. MultiverseCore - Working
 5. Parchment - Working
 6. WorldEdit - Working
+7. **AuthMe** - Crashes.
+8. **WorldGuard** - Crashes.
+9. **ChatGuard** - Crashes.
