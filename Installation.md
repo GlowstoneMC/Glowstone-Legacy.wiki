@@ -24,7 +24,7 @@ If you drop it in your current server folder, it will automatically migrate most
 4. Rename the JAR file to glowstone.jar
 5. Create a new start script (start.sh) to launch the JAR:  
 `#!/bin/sh`  
-`java -Xms512M -Xmx1536M -XX:MaxPermSize=128M -jar spigot.jar`  
+`java -Xms512M -Xmx1536M -XX:MaxPermSize=128M -jar glowstone.jar`  
 6. Open terminal, go to your Glowstone folder and enter this command to give the script execute permissions:  
 `chmod +x start.sh`  
 7. Enter this command in the terminal to start the server:  
@@ -37,7 +37,7 @@ If you drop it in your current server folder, it will automatically migrate most
 4. Rename the JAR file to glowstone.jar
 5. Create a new start script (start.sh) to launch the JAR:  
 `#!/bin/sh`  
-`java -Xms512M -Xmx1536M -XX:MaxPermSize=128M -jar spigot.jar`  
+`java -Xms512M -Xmx1536M -XX:MaxPermSize=128M -jar glowstone.jar`  
 6. Open terminal and **type** (not enter) this command to give the script execute permissions:  
 `chmod a+x` 
 7. Drag start.sh into the Terminal window. Confirm there is a space between chmod a+x and the start.sh path.
