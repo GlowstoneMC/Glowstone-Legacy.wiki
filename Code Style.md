@@ -12,7 +12,7 @@ This page documents code style guidelines. For general contributing guidelines, 
 * No 80 character line limit or 'weird' midstatement newlines.
 * Avoid nested code structures.
 * All files must end with a new line.
-* In the Codec networking files. Each get must be in it's variable. (Example: `int health = buffer.getInt()`)
+* In the Codec networking files. Each get must be in it's variable. Example: `int health = buffer.getInt()`
 
 Javadoc guidelines (not completely strict):
 * `@Override` methods should not have docs. They inherit their parent's docs.
