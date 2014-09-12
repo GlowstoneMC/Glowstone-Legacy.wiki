@@ -21,7 +21,11 @@ Please check the for **[open issues](https://github.com/SpaceManiac/Glowstone/is
 * CommandHelper
   * **Problem:** Lots of API calls fail due to API incompleteness.
   * **Workaround:** None.
-  * **Developer:** Nothing to do.
+  * **Developer:** (needs ticket!)
+* ClearLagg
+  * **Problem:**: `/lagg area <radius>` says `Thats not an integer`. Everything else *seems* to work 
+  * **Workaround:** None.
+  * **Developer:** Bug: [#261](https://github.com/GlowstoneMC/Glowstone/issues/261)
 
 # Not working
 
