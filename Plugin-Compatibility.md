@@ -29,7 +29,7 @@ Please check the for **[open issues](https://github.com/SpaceManiac/Glowstone/is
 * SkyWars
   * **Problem:** Items with enchantments can't be used in kits
   * **Workaround:** Don't use items with enchantments in kits.
-  * **Developer:** `org.bukkit.enchantments.Enchantment.getByName(String)` always returns null. Bug: [#262]
+  * **Developer:** `org.bukkit.enchantments.Enchantment.getByName(String)` always returns null. Bug: [#262](https://github.com/GlowstoneMC/Glowstone/issues/262)
 
 # Not working
 
