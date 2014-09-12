@@ -54,6 +54,10 @@ Please check the for **[open issues](https://github.com/SpaceManiac/Glowstone/is
   * **Problem:** Fails silently
   * **Workaround:** None
   * **Developer:** Needs Visibility API - Bug: [#121](https://github.com/GlowstoneMC/Glowstone/issues/121)
+* ScoreboardStats
+  * **Problem:** Exception at startup (`Cannot parse version String '1.8-28-g73e8496-dev'`)
+  * **Workaround:** None
+  * **Developer:** [Reported bug to ScoreboardStats](https://github.com/games647/ScoreboardStats/issues/32)
 
 ## Not working due to missing dependencies
 
