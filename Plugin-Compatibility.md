@@ -11,6 +11,7 @@ Please check the for **[open issues](https://github.com/SpaceManiac/Glowstone/is
 * Parchment
 * WorldEdit
 * LWC
+* SkyWars ([skywars](http://dev.bukkit.org/bukkit-plugins/skywars/), not [skywars-plugin](http://dev.bukkit.org/bukkit-plugins/skywars-plugin/))
 
 # Partially working
 
