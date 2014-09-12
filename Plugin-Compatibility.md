@@ -62,6 +62,7 @@ See [#143](https://github.com/GlowstoneMC/Glowstone/issues/143) for more details
 * SimpleSpawnLite (sqlite-jdbc)
 * PlayTime (sqlite-jdbc)
 * ChestShop (log4j)
+* NPlugins suite (log4j) (See [NP-230](http://jira.ribesg.fr/browse/NP-230))
 
 ## Plugins that require craftbukkit / net.minecraft.server
 
