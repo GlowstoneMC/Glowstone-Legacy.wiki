@@ -16,32 +16,45 @@ Please check the for **[open issues](https://github.com/SpaceManiac/Glowstone/is
 #### Partially working
 
 * GroupManager
-  * Works with workaround
-  * Workaround: create a server.properties in the server root with 'level-name' set to your default world
-  * Does not support prefixes **(Needs ticket!)**
+  * **Problem:** Does not support prefixes and does not detect default world
+  * **Workaround:** create a server.properties in the server root with 'level-name' set to your default world
+  * **Developer:** (needs ticket!)
 
 #### Not working
 
 * Skript
-  * Loads but does not work right **(Needs ticket!)**
-  * Workaround: Use [Parchment instead](http://dev.bukkit.org/bukkit-plugins/parchment/).
-* AuthMe - Crashes **(Needs ticket!)**
-* WorldGuard - Crashes **(Needs ticket!)**
-* ChatGuard - Crashes **(Needs ticket!)**
-* Any chat plugin - Fails silently. Needs AsyncPlayerChatEvent - Bug: [#103](https://github.com/GlowstoneMC/Glowstone/issues/103). PR: [#107](https://github.com/GlowstoneMC/Glowstone/issues/107)
-* VanishNoPacket - Fails silently. Needs Visibility API - Bug: [#121](https://github.com/GlowstoneMC/Glowstone/issues/121)
-
-#### Plugins requiring libraries not included
-
-Such as sqlite-jdbc or mysql-connector-java
-
-Bug: [#143](https://github.com/GlowstoneMC/Glowstone/issues/143)
-
-* CoreProtect
-* SimpleSpawnLite
-* PlayTime
-
-## Not working due to CraftBukkit requirement
-
+  * **Problem:** Loads but does not work right 
+  * **Workaround:** Use [Parchment instead](http://dev.bukkit.org/bukkit-plugins/parchment/).
+  * **Developer:** (needs ticket!)
+* AuthMe
+  * **Problem:** Crashes 
+  * **Workaround:** None
+  * **Developer:** (needs ticket!)
+* WorldGuard
+  * **Problem:** Crashes 
+  * **Workaround:** None
+  * **Developer:** (needs ticket!)
+* ChatGuard
+  * **Problem:** Crashes 
+  * **Workaround:** None
+  * **Developer:** (needs ticket!)
+* Any chat plugin
+  * **Problem:** Fails silently
+  * **Workaround:** None
+  * **Developer:** Needs AsyncPlayerChatEvent - Bug: [#103](https://github.com/GlowstoneMC/Glowstone/issues/103). PR: [#107]  (https://github.com/GlowstoneMC/Glowstone/issues/107)
+* VanishNoPacket
+  * **Problem:** Fails silently
+  * **Workaround:** None
+  * **Developer:** Needs Visibility API - Bug: [#121](https://github.com/GlowstoneMC/Glowstone/issues/121)
+* CoreProtect, SimpleSpawnLite, PlayTime
+  * **Problem:** Library missing
+  * **Workaround:** None
+  * **Developer:** sqlite-jdbc or mysql-connector-java missing. Bug: [#143](https://github.com/GlowstoneMC/Glowstone/issues/143)
 * Dynmap
-* ProtocolLib (See [#144](https://github.com/GlowstoneMC/Glowstone/issues/144))
+  * **Problem:** CraftBukkit dependency
+  * **Workaround:** None
+  * **Developer:** (needs ticket!)
+* ProtocolLib 
+  * **Problem:** CraftBukkit dependency
+  * **Workaround:** None
+  * **Developer:** Bug: [#144](https://github.com/GlowstoneMC/Glowstone/issues/144)
