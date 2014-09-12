@@ -30,3 +30,8 @@ Please check the for **[open issues](https://github.com/SpaceManiac/Glowstone/is
 * ChatGuard - Crashes **(Needs ticket!)**
 * Any chat plugin - Fails silently. Needs AsyncPlayerChatEvent - Bug: [#103](https://github.com/GlowstoneMC/Glowstone/issues/103). PR: [#107](https://github.com/GlowstoneMC/Glowstone/issues/107)
 * VanishNoPacket - Fails silently. Needs Visibility API - Bug: [#121](https://github.com/GlowstoneMC/Glowstone/issues/121)
+
+## Not working due to CraftBukkit requirement
+
+* Dynmap
+* ProtocolLib (See [#144](https://github.com/GlowstoneMC/Glowstone/issues/144))
