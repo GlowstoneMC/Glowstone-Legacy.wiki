@@ -69,3 +69,4 @@ See [#143](https://github.com/GlowstoneMC/Glowstone/issues/143) for more details
 * ProtocolLib (Bug [#144](https://github.com/GlowstoneMC/Glowstone/issues/144))
 * OpenInv
 * Factions
+* EchoPet
