@@ -20,6 +20,8 @@ Please check the for **[open issues](https://github.com/SpaceManiac/Glowstone/is
   * **Developer:** (needs ticket!)
 * CommandHelper
   * **Problem:** Lots of API calls fail due to API incompleteness.
+  * **Workaround:** None.
+  * **Developer:** Nothing to do.
 
 # Not working
 
