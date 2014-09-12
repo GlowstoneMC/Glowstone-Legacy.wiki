@@ -38,7 +38,7 @@ Please check the for **[open issues](https://github.com/SpaceManiac/Glowstone/is
   * **Workaround:** Use [Parchment instead](http://dev.bukkit.org/bukkit-plugins/parchment/).
   * **Developer:** (needs ticket!)
 * AuthMe
-  * **Problem:** Crashes 
+  * **Problem:** ??? 
   * **Workaround:** None
   * **Developer:** (needs ticket!)
 * WorldGuard
@@ -46,7 +46,7 @@ Please check the for **[open issues](https://github.com/SpaceManiac/Glowstone/is
   * **Workaround:** None
   * **Developer:** [#265](https://github.com/GlowstoneMC/Glowstone/issues/265)
 * ChatGuard
-  * **Problem:** Crashes 
+  * **Problem:** ??? 
   * **Workaround:** None
   * **Developer:** (needs ticket!)
 * Any chat plugin
