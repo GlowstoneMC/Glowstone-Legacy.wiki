@@ -53,10 +53,15 @@ Please check the for **[open issues](https://github.com/SpaceManiac/Glowstone/is
   * **Problem:** Fails silently
   * **Workaround:** None
   * **Developer:** Needs Visibility API - Bug: [#121](https://github.com/GlowstoneMC/Glowstone/issues/121)
-* CoreProtect, SimpleSpawnLite, PlayTime
-  * **Problem:** Library missing
-  * **Workaround:** None
-  * **Developer:** sqlite-jdbc or mysql-connector-java missing. Bug: [#143](https://github.com/GlowstoneMC/Glowstone/issues/143)
+
+## Not working due to missing dependencies
+
+See [#143](https://github.com/GlowstoneMC/Glowstone/issues/143) for more details on this issue.
+
+* CoreProtect (sqlite-jdbc)
+* SimpleSpawnLite (sqlite-jdbc)
+* PlayTime (sqlite-jdbc)
+* ChestShop (log4j)
 
 ## Plugins that require craftbukkit
 
