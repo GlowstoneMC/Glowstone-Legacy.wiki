@@ -18,6 +18,8 @@ Please check the for **[open issues](https://github.com/SpaceManiac/Glowstone/is
   * **Problem:** Does not support prefixes and does not detect default world
   * **Workaround:** create a server.properties in the server root with 'level-name' set to your default world
   * **Developer:** (needs ticket!)
+* CommandHelper
+  * **Problem:** Lots of API calls fail due to API incompleteness.
 
 # Not working
 
