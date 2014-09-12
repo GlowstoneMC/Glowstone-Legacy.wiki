@@ -6,21 +6,21 @@ Glowstone should have compatibility with all plugins that only use Bukkit calls,
 Feel free to list and add comments on compatibility of [Bukkit plugins](http://plugins.bukkit.org/).   
 Please check the for **[open issues](https://github.com/SpaceManiac/Glowstone/issues)** and link or create as needed.
 
-## Working
+#### Working
 
 * Essentials
 * MultiverseCore
 * Parchment
 * WorldEdit
 
-## Partially working
+#### Partially working
 
 * GroupManager
   * Works with workaround
   * Workaround: create a server.properties in the server root with 'level-name' set to your default world
   * Does not support prefixes **(Needs ticket!)**
 
-## Not working
+#### Not working
 
 * Skript
   * Loads but does not work right **(Needs ticket!)**
@@ -31,7 +31,7 @@ Please check the for **[open issues](https://github.com/SpaceManiac/Glowstone/is
 * Any chat plugin - Fails silently. Needs AsyncPlayerChatEvent - Bug: [#103](https://github.com/GlowstoneMC/Glowstone/issues/103). PR: [#107](https://github.com/GlowstoneMC/Glowstone/issues/107)
 * VanishNoPacket - Fails silently. Needs Visibility API - Bug: [#121](https://github.com/GlowstoneMC/Glowstone/issues/121)
 
-## Plugins requiring libraries not included
+#### Plugins requiring libraries not included
 
 Such as sqlite-jdbc or mysql-connector-java
 
