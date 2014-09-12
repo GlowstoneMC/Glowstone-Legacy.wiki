@@ -20,11 +20,9 @@ Please check the for **[open issues](https://github.com/SpaceManiac/Glowstone/is
   * **Developer:** (needs ticket!)
 * CommandHelper
   * **Problem:** Lots of API calls fail due to API incompleteness.
-  * **Workaround:** None.
   * **Developer:** (needs ticket!)
 * ClearLagg
   * **Problem:** `/lagg area <radius>` says `Thats not an integer`. Everything else *seems* to work 
-  * **Workaround:** None.
   * **Developer:** Bug: [#261](https://github.com/GlowstoneMC/Glowstone/issues/261)
 * SkyWars
   * **Problem:** Items with enchantments can't be used in kits
@@ -39,27 +37,21 @@ Please check the for **[open issues](https://github.com/SpaceManiac/Glowstone/is
   * **Developer:** (needs ticket!)
 * AuthMe
   * **Problem:** ??? 
-  * **Workaround:** None
   * **Developer:** (needs ticket!)
 * WorldGuard
   * **Problem:** Throws exceptions on every right click
-  * **Workaround:** None
   * **Developer:** [#265](https://github.com/GlowstoneMC/Glowstone/issues/265)
 * ChatGuard
-  * **Problem:** ??? 
-  * **Workaround:** None
+  * **Problem:** ???
   * **Developer:** (needs ticket!)
 * Any chat plugin
   * **Problem:** Fails silently
-  * **Workaround:** None
   * **Developer:** Needs AsyncPlayerChatEvent - Bug: [#103](https://github.com/GlowstoneMC/Glowstone/issues/103). PR: [#107]  (https://github.com/GlowstoneMC/Glowstone/issues/107)
 * VanishNoPacket
   * **Problem:** Fails silently
-  * **Workaround:** None
   * **Developer:** Needs Visibility API - Bug: [#121](https://github.com/GlowstoneMC/Glowstone/issues/121)
 * ScoreboardStats
   * **Problem:** Exception at startup (`Cannot parse version String '1.8-28-g73e8496-dev'`)
-  * **Workaround:** None
   * **Developer:** [Reported bug to ScoreboardStats](https://github.com/games647/ScoreboardStats/issues/32)
 
 ## Not working due to missing dependencies
