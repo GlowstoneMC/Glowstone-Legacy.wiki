@@ -1,12 +1,10 @@
-## Plugins
 Keep in mind that any plugin using CraftBukkit (`org.bukkit.craftbukkit`) or Minecraft (`net.minecraft.server`) calls may not work, as these are not in Glowstone.
 Glowstone should have compatibility with all plugins that only use Bukkit calls, although features may not be implemented in Glowstone, yet.
 
-### Plugin Compatibility List
 Feel free to list and add comments on compatibility of [Bukkit plugins](http://plugins.bukkit.org/).   
 Please check the for **[open issues](https://github.com/SpaceManiac/Glowstone/issues)** and link or create as needed.
 
-#### Working
+# Working
 
 * Essentials
 * MultiverseCore
@@ -14,14 +12,14 @@ Please check the for **[open issues](https://github.com/SpaceManiac/Glowstone/is
 * WorldEdit
 * LWC
 
-#### Partially working
+# Partially working
 
 * GroupManager
   * **Problem:** Does not support prefixes and does not detect default world
   * **Workaround:** create a server.properties in the server root with 'level-name' set to your default world
   * **Developer:** (needs ticket!)
 
-#### Not working
+# Not working
 
 * Skript
   * **Problem:** Loads but does not work right 
