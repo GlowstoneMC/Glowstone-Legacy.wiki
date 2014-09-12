@@ -63,8 +63,9 @@ See [#143](https://github.com/GlowstoneMC/Glowstone/issues/143) for more details
 * PlayTime (sqlite-jdbc)
 * ChestShop (log4j)
 
-## Plugins that require craftbukkit
+## Plugins that require craftbukkit / net.minecraft.server
 
 * Dynmap
 * ProtocolLib (Bug [#144](https://github.com/GlowstoneMC/Glowstone/issues/144))
 * OpenInv
+* Factions
