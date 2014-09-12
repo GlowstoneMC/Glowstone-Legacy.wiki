@@ -16,16 +16,17 @@ Please check the for **[open issues](https://github.com/SpaceManiac/Glowstone/is
 ## Partially working
 
 * GroupManager
-  * Works with workaround, does not support prefixes.
+  * Works with workaround
   * Workaround: create a server.properties in the server root with 'level-name' set to your default world
+  * Does not support prefixes **(Needs ticket!)**
 
 ## Not working
 
 * Skript
-  * Loads but does not work right  
+  * Loads but does not work right **(Needs ticket!)**
   * Workaround: Use [Parchment instead](http://dev.bukkit.org/bukkit-plugins/parchment/).
 * AuthMe - Crashes **(Needs ticket!)**
-* WorldGuard - Crashes
-* ChatGuard - Crashes
+* WorldGuard - Crashes **(Needs ticket!)**
+* ChatGuard - Crashes **(Needs ticket!)**
 * Any chat plugin - Fails silently. Needs AsyncPlayerChatEvent - Bug: #103. PR: #107 
-* VanishNoPacket - Fails silently. Needs Visibility API - Bug: #121 
+* VanishNoPacket - Fails silently. Needs Visibility API - Bug: #121
