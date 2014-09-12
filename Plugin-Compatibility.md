@@ -11,7 +11,6 @@ Please check the for **[open issues](https://github.com/SpaceManiac/Glowstone/is
 * Parchment
 * WorldEdit
 * LWC
-* SkyWars ([skywars](http://dev.bukkit.org/bukkit-plugins/skywars/), not [skywars-plugin](http://dev.bukkit.org/bukkit-plugins/skywars-plugin/))
 
 # Partially working
 
@@ -24,9 +23,13 @@ Please check the for **[open issues](https://github.com/SpaceManiac/Glowstone/is
   * **Workaround:** None.
   * **Developer:** (needs ticket!)
 * ClearLagg
-  * **Problem:**: `/lagg area <radius>` says `Thats not an integer`. Everything else *seems* to work 
+  * **Problem:** `/lagg area <radius>` says `Thats not an integer`. Everything else *seems* to work 
   * **Workaround:** None.
   * **Developer:** Bug: [#261](https://github.com/GlowstoneMC/Glowstone/issues/261)
+* SkyWars
+  * **Problem:** Items with enchantments can't be used in kits
+  * **Workaround:** Don't use items with enchantments in kits.
+  * **Developer:** `org.bukkit.enchantments.Enchantment.getByName(String)` always returns null. Bug: [#262]
 
 # Not working
 
