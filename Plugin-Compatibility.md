@@ -42,9 +42,9 @@ Please check the for **[open issues](https://github.com/SpaceManiac/Glowstone/is
   * **Workaround:** None
   * **Developer:** (needs ticket!)
 * WorldGuard
-  * **Problem:** Crashes 
+  * **Problem:** Throws exceptions on every right click
   * **Workaround:** None
-  * **Developer:** (needs ticket!)
+  * **Developer:** [#265](https://github.com/GlowstoneMC/Glowstone/issues/265)
 * ChatGuard
   * **Problem:** Crashes 
   * **Workaround:** None
