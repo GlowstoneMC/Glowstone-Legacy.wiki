@@ -1,8 +1,6 @@
 This page documents code style guidelines. For general contributing guidelines, see [CONTRIBUTING.md](https://github.com/SpaceManiac/Glowstone/blob/master/CONTRIBUTING.md).
 
 * Generally, follow [Oracle](http://www.oracle.com/technetwork/java/javase/documentation/codeconvtoc-136057.html)'s formatting standards ([alt link](http://www.oracle.com/technetwork/java/codeconventions-150003.pdf)).
-* No tabs - use 4 spaces instead.
-* All submitted code must follow [Java Conventions].
 * The indentation should solely consist of 4 spaces instead of tabs.
 * No trailing whitespaces for code lines, comments or configuration files.
 * No CRLF line endings, only LF is allowed.
@@ -12,7 +10,6 @@ This page documents code style guidelines. For general contributing guidelines, 
 * No 80 character line limit or 'weird' midstatement newlines.
 * Avoid nested code structures.
 * All files must end with a new line.
-* In the Codec networking files. Each get must be in it's variable. Example: `int health = buffer.getInt()`
 
 Javadoc guidelines (not completely strict):
 * `@Override` methods should not have docs. They inherit their parent's docs.
@@ -21,3 +18,6 @@ Javadoc guidelines (not completely strict):
 * Public classes except protocol internals should have docs.
 * Fields on classes that are not simple data structures should have docs.
 * When in doubt, docs.
+
+Weird specifics:
+* In the message codecs, each read from the buffer should be assigned to a variable before the message is constructed. Avoid constructs like `return new XMessage(buffer.readInt());`
