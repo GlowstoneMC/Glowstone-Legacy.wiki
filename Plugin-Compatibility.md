@@ -49,11 +49,9 @@ Please check the for **[open issues](https://github.com/SpaceManiac/Glowstone/is
   * **Problem:** Library missing
   * **Workaround:** None
   * **Developer:** sqlite-jdbc or mysql-connector-java missing. Bug: [#143](https://github.com/GlowstoneMC/Glowstone/issues/143)
+
+## Plugins that require craftbukkit
+
 * Dynmap
-  * **Problem:** CraftBukkit dependency
-  * **Workaround:** None
-  * **Developer:** (needs ticket!)
-* ProtocolLib 
-  * **Problem:** CraftBukkit dependency
-  * **Workaround:** None
-  * **Developer:** Bug: [#144](https://github.com/GlowstoneMC/Glowstone/issues/144)
+* ProtocolLib (Bug [#144](https://github.com/GlowstoneMC/Glowstone/issues/144))
+* OpenInv
