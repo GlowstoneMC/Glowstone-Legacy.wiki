@@ -12,6 +12,7 @@ Please check the for **[open issues](https://github.com/SpaceManiac/Glowstone/is
 * MultiverseCore
 * Parchment
 * WorldEdit
+* LWC
 
 #### Partially working
 
