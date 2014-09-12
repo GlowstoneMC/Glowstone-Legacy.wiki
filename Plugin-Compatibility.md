@@ -66,6 +66,7 @@ See [#143](https://github.com/GlowstoneMC/Glowstone/issues/143) for more details
 ## Plugins that require craftbukkit / net.minecraft.server
 
 * Dynmap
+  * Is being updated to support Glowstone, see commits [551f35](https://github.com/webbukkit/dynmap/commit/551f35f3f90038612393b387f26efb1cafd0373f) and [ac0f75](https://github.com/webbukkit/dynmap/commit/ac0f756faede7b105cd19f22b01ece7d1accada3)
 * ProtocolLib (Bug [#144](https://github.com/GlowstoneMC/Glowstone/issues/144))
 * OpenInv
 * Factions
