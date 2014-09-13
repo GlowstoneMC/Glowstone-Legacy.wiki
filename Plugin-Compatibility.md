@@ -28,6 +28,9 @@ Please check the for **[open issues](https://github.com/SpaceManiac/Glowstone/is
   * **Problem:** Items with enchantments can't be used in kits
   * **Workaround:** Don't use items with enchantments in kits.
   * **Developer:** `org.bukkit.enchantments.Enchantment.getByName(String)` always returns null. Bug: [#262](https://github.com/GlowstoneMC/Glowstone/issues/262)
+  * **Problem:** If the server stops when there are games running, people aren't teleported back
+  * **Workaround:** Cancel all games before stopping server
+  * **Developer:** PlayerQuitEvents aren't called when shutting down. (needs ticket!)
 
 # Not working
 
