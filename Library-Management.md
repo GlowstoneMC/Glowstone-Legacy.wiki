@@ -1,6 +1,6 @@
 This page contains instructions on how to make plugins that depend on libraries such as sqlite, mysql, etc
 
-The 'right' method to handle libraries has not been decided yet, see issue [https://github.com/GlowstoneMC/Glowstone/issues/143](#143) for more details. The instructions here are considered a workaround (this may change in the future).
+The 'right' method to handle libraries has not been decided yet, see issue [#143](https://github.com/GlowstoneMC/Glowstone/issues/143) for more details. The instructions here are considered a workaround (this may change in the future).
 
 Basically, you need to add jars to the classpath. The general format for this is:
 
@@ -8,7 +8,7 @@ Basically, you need to add jars to the classpath. The general format for this is
 java -cp glowstone.jar:library1.jar:library2.jar net.glowstone.GlowServer
 ```
 
-Where "glowstone.jar" is what would be in the -jar parameter before, and library1.jar / library2.jar are two optional libraries.
+Where "glowstone.jar" is what would be in the -jar parameter before, and library1.jar / library2.jar are two optional libraries. You can add as many libraries as you want, just separate their names with colons.
 
 ## log4j2
 
