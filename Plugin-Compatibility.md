@@ -31,6 +31,11 @@ Please check the for **[open issues](https://github.com/SpaceManiac/Glowstone/is
   * **Problem:** If the server stops when there are games running, people aren't teleported back
   * **Workaround:** Cancel all games before stopping server
   * **Developer:** PlayerQuitEvents aren't called when shutting down. (needs ticket!)
+* CoreProtect
+  * Needs sqlite-jdbc, see [[Library Management]]
+  * **Problem:** Some events are not logged.
+  * **Workaround:** Don't use glowstone in your production server.
+  * **Developer:** Bug [#271](https://github.com/GlowstoneMC/Glowstone/issues/271)
 
 # Not working
 
