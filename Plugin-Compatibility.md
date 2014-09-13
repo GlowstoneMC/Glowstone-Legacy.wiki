@@ -59,7 +59,7 @@ Please check the for **[open issues](https://github.com/SpaceManiac/Glowstone/is
 
 ## Not working due to missing dependencies
 
-See [#143](https://github.com/GlowstoneMC/Glowstone/issues/143) for more details on this issue.
+See [[Library Management]] on how to make these plugins work. Bug: [#143](https://github.com/GlowstoneMC/Glowstone/issues/143)
 
 * CoreProtect (sqlite-jdbc)
 * SimpleSpawnLite (sqlite-jdbc)
