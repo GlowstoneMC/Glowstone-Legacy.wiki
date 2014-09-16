@@ -17,6 +17,7 @@ The `glowstone.yml` file allows you to edit your server settings. It can be foun
 
     shutdown-message: Server shutting down  
 
+Optional additional setting for binding to a specific ip, e.g.: ip: 123.123.123.123
 
 ###folders:  
     plugins: plugins 
