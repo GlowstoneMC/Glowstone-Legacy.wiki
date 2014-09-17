@@ -12,6 +12,18 @@ Please check the for **[open issues](https://github.com/SpaceManiac/Glowstone/is
 * WorldEdit
 * LWC
 
+# Should Work - Not Tested
+
+* Any chat plugin
+  * **Problem:** Fails silently
+  * **Developer:** Needs AsyncPlayerChatEvent - Bug: [#103](https://github.com/GlowstoneMC/Glowstone/issues/103). PR: [#107]  (https://github.com/GlowstoneMC/Glowstone/issues/107) 
+  * **Resolved:** The issues have now been closed. They should work if only the AsyncPlayerChatEvent was what was holding them back. 
+
+* ScoreboardStats
+  * **Problem:** Exception at startup (`Cannot parse version String '1.8-28-g73e8496-dev'`)
+  * **Developer:** [Reported bug to ScoreboardStats](https://github.com/games647/ScoreboardStats/issues/32)
+  * **Resolved:** [a01a3a6](https://github.com/games647/ScoreboardStats/commit/a01a3a6424ed54c3a06de9924583bc5c82988d32)
+ 
 # Partially working
 
 * GroupManager
@@ -52,15 +64,11 @@ Please check the for **[open issues](https://github.com/SpaceManiac/Glowstone/is
 * ChatGuard
   * **Problem:** ???
   * **Developer:** (needs ticket!)
-* Any chat plugin
-  * **Problem:** Fails silently
-  * **Developer:** Needs AsyncPlayerChatEvent - Bug: [#103](https://github.com/GlowstoneMC/Glowstone/issues/103). PR: [#107]  (https://github.com/GlowstoneMC/Glowstone/issues/107) - These have now been closed. They should work if only the AsyncPlayerChatEvent was what was holding them back. 
+
 * VanishNoPacket
   * **Problem:** Fails silently
   * **Developer:** Needs Visibility API - Bug: [#121](https://github.com/GlowstoneMC/Glowstone/issues/121)
-* ScoreboardStats
-  * **Problem:** Exception at startup (`Cannot parse version String '1.8-28-g73e8496-dev'`)
-  * **Developer:** [Reported bug to ScoreboardStats](https://github.com/games647/ScoreboardStats/issues/32)
+
 
 ## Not working due to missing dependencies
 
