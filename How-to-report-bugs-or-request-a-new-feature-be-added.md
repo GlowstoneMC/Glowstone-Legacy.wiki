@@ -2,6 +2,8 @@
 
 First off, thank you for taking the time to want to improve the Glowstone server. Every time you post a bug or feature that can be fixed, it will further advance the project and improve it in general, so thank you for taking the time to do it.
 
+**With both bugs and feature requests please open each bug / feature request in a separate issue. It allows far easier administration of the project. **
+
 ## Bugs
 
 ### Getting Started
