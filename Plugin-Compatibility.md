@@ -47,7 +47,9 @@ Please check the for **[open issues](https://github.com/SpaceManiac/Glowstone/is
   * Needs sqlite-jdbc, see [[Library Management]]
   * **Problem:** Some events are not logged.
   * **Workaround:** Don't use glowstone in your production server.
-  * **Developer:** Bugs [#271](https://github.com/GlowstoneMC/Glowstone/issues/271), [#273](https://github.com/GlowstoneMC/Glowstone/issues/273), [#103](https://github.com/GlowstoneMC/Glowstone/issues/103)
+  * **Developer:** Bugs [#271](https://github.com/GlowstoneMC/Glowstone/issues/271), [#273]
+(https://github.com/GlowstoneMC/Glowstone/issues/273), [#103](https://github.com/GlowstoneMC/Glowstone/issues/103)
+  * **Update:** Issue [#103](https://github.com/GlowstoneMC/Glowstone/issues/103) has now been closed. The other 2 issues will probably however stop it from working.
 
 # Not working
 
