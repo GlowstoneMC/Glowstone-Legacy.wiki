@@ -13,7 +13,7 @@ In the meantime, visit our IRC at `#glowstone` on `irc.esper.net`.
 
 ## Using Glowstone
 * [Configuration guide](https://github.com/SpaceManiac/Glowstone/wiki/Configuration-Guide)
-* [Report a bug or request a feature](https://github.com/SpaceManiac/Glowstone/issues/new)
+* [Report a bug or request a feature](https://github.com/GlowstoneMC/Glowstone/wiki/How-to-report-bugs-or-request-a-new-feature-be-added)
 
 ## Downloads
 * [Download](http://ci.chrisgward.com/job/Glowstone/)
