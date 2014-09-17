@@ -54,7 +54,7 @@ Please check the for **[open issues](https://github.com/SpaceManiac/Glowstone/is
   * **Developer:** (needs ticket!)
 * Any chat plugin
   * **Problem:** Fails silently
-  * **Developer:** Needs AsyncPlayerChatEvent - Bug: [#103](https://github.com/GlowstoneMC/Glowstone/issues/103). PR: [#107]  (https://github.com/GlowstoneMC/Glowstone/issues/107)
+  * **Developer:** Needs AsyncPlayerChatEvent - Bug: [#103](https://github.com/GlowstoneMC/Glowstone/issues/103). PR: [#107]  (https://github.com/GlowstoneMC/Glowstone/issues/107) - These have now been closed. They should work if only the AsyncPlayerChatEvent was what was holding them back. 
 * VanishNoPacket
   * **Problem:** Fails silently
   * **Developer:** Needs Visibility API - Bug: [#121](https://github.com/GlowstoneMC/Glowstone/issues/121)
