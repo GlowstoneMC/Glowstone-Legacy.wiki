@@ -15,6 +15,7 @@ Please check the for **[open issues](https://github.com/SpaceManiac/Glowstone/is
 * Herochat
 * AnHeroBridge
 * Vault
+* ChatGuard
 
 # Partially working
 
@@ -56,9 +57,6 @@ Please check the for **[open issues](https://github.com/SpaceManiac/Glowstone/is
 * WorldGuard
   * **Problem:** Throws exceptions on every right click
   * **Developer:** [#265](https://github.com/GlowstoneMC/Glowstone/issues/265)
-* ChatGuard
-  * **Problem:** ???
-  * **Developer:** (needs ticket!)
 * VanishNoPacket
   * **Problem:** Fails silently
   * **Developer:** Needs Visibility API - Bug: [#121](https://github.com/GlowstoneMC/Glowstone/issues/121)
