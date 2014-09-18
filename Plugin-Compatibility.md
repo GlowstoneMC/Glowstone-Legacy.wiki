@@ -11,13 +11,9 @@ Please check the for **[open issues](https://github.com/SpaceManiac/Glowstone/is
 * Parchment
 * WorldEdit
 * LWC
+* CraftIRC
 
 # Should Work - Not Tested
-
-* Any chat plugin
-  * **Problem:** Fails silently
-  * **Developer:** Needs AsyncPlayerChatEvent - Bug: [#103](https://github.com/GlowstoneMC/Glowstone/issues/103). PR: [#107]  (https://github.com/GlowstoneMC/Glowstone/issues/107) 
-  * **Resolved:** The issues have now been closed. They should work if only the AsyncPlayerChatEvent was what was holding them back. 
 
 * ScoreboardStats
   * **Problem:** Exception at startup (`Cannot parse version String '1.8-28-g73e8496-dev'`)
