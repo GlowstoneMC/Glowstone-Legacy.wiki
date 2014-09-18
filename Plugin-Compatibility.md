@@ -12,6 +12,9 @@ Please check the for **[open issues](https://github.com/SpaceManiac/Glowstone/is
 * WorldEdit
 * LWC
 * CraftIRC
+* Herochat
+* AnHeroBridge
+* Vault
 
 # Partially working
 
