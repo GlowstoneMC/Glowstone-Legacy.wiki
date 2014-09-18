@@ -47,15 +47,15 @@ Please check the for **[open issues](https://github.com/SpaceManiac/Glowstone/is
 * FirstJoinPlus
   * **Problem:** Potion effects and fireworks don't work (everything else does)
   * **Developer:**  [#295](https://github.com/GlowstoneMC/Glowstone/issues/295) for potion effects, [#139](https://github.com/GlowstoneMC/Glowstone/issues/139) for fireworks
+* AuthMe
+  * **Problem:** Does not block player movement before login
+  * **Developer:** [#222](https://github.com/GlowstoneMC/Glowstone/issues/222)
 
 # Not working
 
 * Skript
   * **Problem:** Loads but does not work right 
   * **Workaround:** Use [Parchment instead](http://dev.bukkit.org/bukkit-plugins/parchment/).
-  * **Developer:** (needs ticket!)
-* AuthMe
-  * **Problem:** ??? 
   * **Developer:** (needs ticket!)
 * WorldGuard
   * **Problem:** Throws exceptions on every right click
@@ -66,7 +66,6 @@ Please check the for **[open issues](https://github.com/SpaceManiac/Glowstone/is
 * ScoreboardStats
   * **Problem:** Needs scoreboard API
   * **Developer:** [#81](https://github.com/GlowstoneMC/Glowstone/issues/81)
-
 
 ## Not working due to missing dependencies
 
