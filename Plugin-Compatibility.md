@@ -44,7 +44,9 @@ Please check the for **[open issues](https://github.com/SpaceManiac/Glowstone/is
   * **Developer:** Bugs [#271](https://github.com/GlowstoneMC/Glowstone/issues/271), [#273]
 (https://github.com/GlowstoneMC/Glowstone/issues/273)
   * **Progress:** The [blockevents](https://github.com/GlowstoneMC/Glowstone/tree/blockevents) branch fixes these issues
-
+* FirstJoinPlus
+  * **Problem:** Potion effects and fireworks don't work (everything else does)
+  * **Developer:**  [#295](https://github.com/GlowstoneMC/Glowstone/issues/295) for potion effects, [#139](https://github.com/GlowstoneMC/Glowstone/issues/139) for fireworks
 
 # Not working
 
