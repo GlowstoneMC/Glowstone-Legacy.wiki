@@ -44,8 +44,9 @@ Please check the for **[open issues](https://github.com/SpaceManiac/Glowstone/is
   * **Problem:** Some events are not logged.
   * **Workaround:** Don't use glowstone in your production server.
   * **Developer:** Bugs [#271](https://github.com/GlowstoneMC/Glowstone/issues/271), [#273]
-(https://github.com/GlowstoneMC/Glowstone/issues/273), [#103](https://github.com/GlowstoneMC/Glowstone/issues/103)
-  * **Update:** Issue [#103](https://github.com/GlowstoneMC/Glowstone/issues/103) has now been closed. The other 2 issues will probably however stop it from working.
+(https://github.com/GlowstoneMC/Glowstone/issues/273)
+  * **Progress:** The [blockevents](https://github.com/GlowstoneMC/Glowstone/tree/blockevents) branch fixes these issues
+
 
 # Not working
 
