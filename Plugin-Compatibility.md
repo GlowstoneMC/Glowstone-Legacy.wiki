@@ -48,6 +48,9 @@ Please check the for **[open issues](https://github.com/SpaceManiac/Glowstone/is
   * **Problem:** Potion effects and fireworks don't work (everything else does)
   * **Developer:**  [#295](https://github.com/GlowstoneMC/Glowstone/issues/295) for potion effects, [#139](https://github.com/GlowstoneMC/Glowstone/issues/139) for fireworks
 * AuthMe
+  * **Problem:** ForceSingleSession setting will prevent all users from logging in
+  * **Workaround:** Disable that setting.
+  * **Developer:** [#296](https://github.com/GlowstoneMC/Glowstone/issues/296)
   * **Problem:** Does not block player movement before login
   * **Developer:** [#222](https://github.com/GlowstoneMC/Glowstone/issues/222)
 
