@@ -16,6 +16,7 @@ Please check the for **[open issues](https://github.com/SpaceManiac/Glowstone/is
 * AnHeroBridge
 * Vault
 * ChatGuard
+* NoSwear
 
 # Partially working
 
