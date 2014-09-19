@@ -17,6 +17,7 @@ Please check the for **[open issues](https://github.com/SpaceManiac/Glowstone/is
 * Vault
 * ChatGuard
 * NoSwear
+* PermissionsEx
 
 # Partially working
 
