@@ -67,6 +67,9 @@ Please check the for **[open issues](https://github.com/SpaceManiac/Glowstone/is
 * ScoreboardStats
   * **Problem:** Needs scoreboard API
   * **Developer:** [#81](https://github.com/GlowstoneMC/Glowstone/issues/81)
+* TNTSweeper v1.0b
+  * **Problem:** Needs scoreboard API
+  * **Developer:** [#310](https://github.com/GlowstoneMC/Glowstone/issues/310) [#311](https://github.com/GlowstoneMC/Glowstone/issues/311)
 
 ## Not working due to missing dependencies
 
