@@ -6,7 +6,7 @@ If you drop it in your current server folder, it will automatically migrate most
 ## Installation
 ### Windows
 
-1. Install Java 7 or higher if you don't have it already from [here](https://www.java.com/en/download/). (verify Java is installed by running 'java -version' (without the quotes) in the Command Prompt.
+1. Install Java 7 or higher if you don't have it already from [here](https://www.java.com/en/download/). (verify Java is installed by running 'java -version' (without the quotes) in the Command Prompt.)
 2. Download the latest build of [Glowstone](http://ci.chrisgward.com/job/Glowstone/lastBuild/).
 3. Move the JAR file to your Glowstone folder.
 4. Rename the JAR file to glowstone.jar
@@ -44,7 +44,7 @@ If you drop it in your current server folder, it will automatically migrate most
 8. Double click the start.sh file.
 
 ## After thoughts
-If you can't access your server from your IP, make sure you have port forwarded or used a UPnP port mapper to allow incoming connections to your server. For server issues, [create an issue](https://github.com/SpaceManiac/Glowstone/issues/new) on Github.
+If you can't access your server from your IP, make sure you have port forwarded or used a UPnP port mapper to allow incoming connections to your server. For server issues, [create an issue](https://github.com/GlowstoneMC/Glowstone/wiki/Opening-Tickets) on Github.
 
 By default, all configuration files are in the config folder of your Glowstone directory.
 
