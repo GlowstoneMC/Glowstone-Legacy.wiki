@@ -2,7 +2,7 @@ Keep in mind that any plugin using CraftBukkit (`org.bukkit.craftbukkit`) or Min
 Glowstone should have compatibility with all plugins that only use Bukkit calls, although features may not be implemented in Glowstone, yet.
 
 Feel free to list and add comments on compatibility of [Bukkit plugins](http://plugins.bukkit.org/).   
-Please check the for **[open issues](https://github.com/SpaceManiac/Glowstone/issues)** and link or create as needed.
+Please check the for [open issues](https://github.com/SpaceManiac/Glowstone/issues) and link or [create](https://github.com/GlowstoneMC/Glowstone/wiki/Opening-Tickets) as needed.
 
 # Working
 
@@ -23,6 +23,8 @@ Please check the for **[open issues](https://github.com/SpaceManiac/Glowstone/is
 
 * GroupManager
   * **Problem:** Does not support prefixes and does not detect default world
+  * **Developer:** (needs ticket!)
+  * **Problem:** Does not detect default world
   * **Workaround:** create a server.properties in the server root with 'level-name' set to your default world
   * **Developer:** (needs ticket!)
 * CommandHelper
@@ -39,12 +41,14 @@ Please check the for **[open issues](https://github.com/SpaceManiac/Glowstone/is
   * **Workaround:** Cancel all games before stopping server
   * **Developer:** PlayerQuitEvents aren't called when shutting down. (needs ticket!)
 * CoreProtect
-  * Needs sqlite-jdbc, see [[Library Management]]
   * **Problem:** Some events may not logged. Container transactions (chests) and sign editing are missing. Main ones seem to work: block break, place, chat/commands.
+  * **Workaround:** Needs sqlite-jdbc, see [[Library Management]]
   * **Developer:** (no specific bugs filed yet)
 * FirstJoinPlus
-  * **Problem:** Potion effects and fireworks don't work (everything else does)
-  * **Developer:**  [#295](https://github.com/GlowstoneMC/Glowstone/issues/295) for potion effects, [#139](https://github.com/GlowstoneMC/Glowstone/issues/139) for fireworks
+  * **Problem:** Potion effects don't work
+  * **Developer:**  [#295](https://github.com/GlowstoneMC/Glowstone/issues/295)
+  * **Problem:** Fireworks don't work
+  * **Developer:** [#139](https://github.com/GlowstoneMC/Glowstone/issues/139)
 * AuthMe
   * **Problem:** ForceSingleSession setting will prevent all users from logging in
   * **Workaround:** Disable that setting.
@@ -56,7 +60,7 @@ Please check the for **[open issues](https://github.com/SpaceManiac/Glowstone/is
 
 * Skript
   * **Problem:** Loads but does not work right 
-  * **Workaround:** Use [Parchment instead](http://dev.bukkit.org/bukkit-plugins/parchment/).
+  * **Workaround:** Use [Parchment](http://dev.bukkit.org/bukkit-plugins/parchment/) instead
   * **Developer:** (needs ticket!)
 * WorldGuard
   * **Problem:** Throws exceptions on every right click
@@ -73,7 +77,7 @@ Please check the for **[open issues](https://github.com/SpaceManiac/Glowstone/is
 
 ## Not working due to missing dependencies
 
-See [[Library Management]] on how to make these plugins work. Bug: [#143](https://github.com/GlowstoneMC/Glowstone/issues/143)
+See [[Library Management]] on how to make these plugins work. Bug [#143](https://github.com/GlowstoneMC/Glowstone/issues/143)
 
 * CoreProtect (sqlite-jdbc)
 * SimpleSpawnLite (sqlite-jdbc)
@@ -86,7 +90,7 @@ See [[Library Management]] on how to make these plugins work. Bug: [#143](https:
 
 * Dynmap
   * Is being updated to support Glowstone, see commits [551f35](https://github.com/webbukkit/dynmap/commit/551f35f3f90038612393b387f26efb1cafd0373f) and [ac0f75](https://github.com/webbukkit/dynmap/commit/ac0f756faede7b105cd19f22b01ece7d1accada3)
-* ProtocolLib (Bug [#144](https://github.com/GlowstoneMC/Glowstone/issues/144))
+* ProtocolLib - Bug [#144](https://github.com/GlowstoneMC/Glowstone/issues/144)
 * OpenInv
 * Factions
 * EchoPet
