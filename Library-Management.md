@@ -23,7 +23,7 @@ Commandline:
 java -cp glowstone.jar:log4j-core-2.0-rc2.jar:log4j-api-2.0-rc2.jar net.glowstone.GlowServer
 ```
 
-**Warning**: Glowstone doesn't use log4j2 internally. Plugins that need log4j2 *may* break in subtle ways
+**Warning**: Glowstone doesn't use log4j2 internally. Plugins that need log4j2 *may* break in subtle ways.
 
 ## sqlite-jdbc
 
