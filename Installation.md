@@ -37,7 +37,9 @@ If you drop it in your current server folder, it will automatically migrate most
 4. Rename the JAR file to glowstone.jar
 5. Create a new start script (start.command) to launch the JAR:  
 `#!/bin/bash`
+
 `cd "$( dirname "$0" )"`
+
 `java -Xmx1024M -jar glowstone.jar -o true`
   
 6. Open terminal and **type** (not enter) this command to give the script execute permissions:  
