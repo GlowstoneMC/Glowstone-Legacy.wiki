@@ -38,7 +38,9 @@ If you drop it in your current server folder, it will automatically migrate most
 5. Create a new start script (start.command) to launch the JAR:  
 
 `#!/bin/bash`
+
 `cd "$( dirname "$0" )"`
+
 `java -Xmx1024M -jar glowstone.jar -o true`
 
 
