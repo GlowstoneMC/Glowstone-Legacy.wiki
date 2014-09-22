@@ -35,13 +35,15 @@ If you drop it in your current server folder, it will automatically migrate most
 2. Download the latest build of [Glowstone](http://ci.chrisgward.com/job/Glowstone/lastBuild/).
 3. Move the JAR file to your Glowstone folder.
 4. Rename the JAR file to glowstone.jar
-5. Create a new start script (start.sh) to launch the JAR:  
-`#!/bin/sh`  
-`java -Xms512M -Xmx1536M -XX:MaxPermSize=128M -jar glowstone.jar`  
+5. Create a new start script (start.command) to launch the JAR:  
+`#!/bin/bash`
+`cd "$( dirname "$0" )"`
+`java -Xmx1024M -jar glowstone.jar -o true`
+  
 6. Open terminal and **type** (not enter) this command to give the script execute permissions:  
 `chmod a+x` 
-7. Drag start.sh into the Terminal window. Confirm there is a space between chmod a+x and the start.sh path.
-8. Double click the start.sh file.
+7. Drag start.sh into the Terminal window. Confirm there is a space between chmod a+x and the start.command path.
+8. Double click the start.command file to start the server.
 
 ## After thoughts
 If you can't access your server from your IP, make sure you have port forwarded or used a UPnP port mapper to allow incoming connections to your server. For server issues, [create an issue](https://github.com/GlowstoneMC/Glowstone/wiki/Opening-Tickets) on Github.
