@@ -11,9 +11,12 @@ If you drop it in your current server folder, it will automatically migrate most
 3. Move the JAR file to your Glowstone folder.
 4. Rename the JAR file to glowstone.jar
 5. Using a text editor like Notepad, create a new start script (start.bat) to launch the JAR:  
-`@echo off`  
-`java -Xms512M -Xmx1536M -XX:MaxPermSize=128M -jar glowstone.jar`  
-`pause`  
+<blockquote>
+<p>@echo off  
+java -Xmx1536M -XX:MaxPermSize=128M -jar glowstone.jar  
+PAUSE
+</p>
+</blockquote>
 6. Double click the start.bat file.
 
 ### Linux
@@ -22,23 +25,33 @@ If you drop it in your current server folder, it will automatically migrate most
 2. Download the latest build of [Glowstone](http://ci.chrisgward.com/job/Glowstone/lastBuild/).
 3. Move the JAR file to your Glowstone folder.
 4. Rename the JAR file to glowstone.jar
-5. Create a new start script (start.sh) to launch the JAR:  
-`#!/bin/sh`  
-`java -Xms512M -Xmx1536M -XX:MaxPermSize=128M -jar glowstone.jar`  
+5. Using a text editor like gedit, nano, vim, or emacs, create a new start script (start.sh) to launch the JAR:  
+<blockquote>
+<p>
+#!/bin/sh  
+ BINDIR=$(dirname "$(readlink -fn "$0")")  
+ cd "$BINDIR"  
+ java -Xmx1536M -XX:MaxPermSize=128M -jar glowstone.jar  
+</p>
+</blockquote>
 6. Open terminal, go to your Glowstone folder and enter this command to give the script execute permissions:  
 `chmod +x start.sh`  
 7. Enter this command in the terminal to start the server:  
 `./start.sh`
 
 ### Mac OS
-1. Install Java 7 or higher if you don't have it already from [here](https://www.java.com/en/download/). (verify Java is installed by running 'java -version' (without the quotes) in the Terminal.)
+1. Install Java 7 or higher if you don't have it already from [here](https://www.java.com/en/download/). (verify Java is installed by running 'java -version' (without the quotes) in the Terminal.) Java 7 may not be automatically used in Terminal, though. Follow [these steps](https://gist.github.com/johan/10590467#step-7) to fix this.
 2. Download the latest build of [Glowstone](http://ci.chrisgward.com/job/Glowstone/lastBuild/).
 3. Move the JAR file to your Glowstone folder.
 4. Rename the JAR file to glowstone.jar
-5. Create a new start script (start.command) to launch the JAR:  
-`#!/bin/bash`  
-`cd "$( dirname "$0" )"`  
-`java -Xmx1024M -jar glowstone.jar -o true`  
+5. Using a text editor like TextEdit, create a new start script (start.command) to launch the JAR:  
+<blockquote>
+<p>
+#!/bin/bash  
+cd "$( dirname "$0" )"  
+java -Xmx1536M -XX:MaxPermSize=128M -jar glowstone.jar -o true  
+</p>
+</blockquote>
 6. Open terminal and **type** (not enter) this command to give the script execute permissions:  
 `chmod a+x` 
 7. Drag start.command into the Terminal window. Confirm there is a space between chmod a+x and the start.command path.
