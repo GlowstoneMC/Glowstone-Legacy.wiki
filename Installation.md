@@ -11,12 +11,11 @@ If you drop it in your current server folder, it will automatically migrate most
 3. Move the JAR file to your Glowstone folder.
 4. Rename the JAR file to glowstone.jar
 5. Using a text editor like Notepad, create a new start script (start.bat) to launch the JAR:  
-<blockquote>
-<p>@echo off  
+```batch
+@echo off  
 java -Xmx1536M -XX:MaxPermSize=128M -jar glowstone.jar  
 PAUSE
-</p>
-</blockquote>
+```
 6. Double click the start.bat file.
 
 ### Linux
@@ -26,18 +25,20 @@ PAUSE
 3. Move the JAR file to your Glowstone folder.
 4. Rename the JAR file to glowstone.jar
 5. Using a text editor like gedit, nano, vim, or emacs, create a new start script (start.sh) to launch the JAR:  
-<blockquote>
-<p>
+```bash
 #!/bin/sh  
- BINDIR=$(dirname "$(readlink -fn "$0")")  
- cd "$BINDIR"  
- java -Xmx1536M -XX:MaxPermSize=128M -jar glowstone.jar  
-</p>
-</blockquote>
+BINDIR=$(dirname "$(readlink -fn "$0")")  
+cd "$BINDIR"  
+java -Xmx1536M -XX:MaxPermSize=128M -jar glowstone.jar  
+```
 6. Open terminal, go to your Glowstone folder and enter this command to give the script execute permissions:  
-`chmod +x start.sh`  
+```bash
+chmod +x start.
+``` 
 7. Enter this command in the terminal to start the server:  
-`./start.sh`
+```bash
+./start.sh
+```
 
 ### Mac OS
 1. Install Java 7 or higher if you don't have it already from [here](https://www.java.com/en/download/). (verify Java is installed by running 'java -version' (without the quotes) in the Terminal.) Java 7 may not be automatically used in Terminal, though. Follow [these steps](https://gist.github.com/johan/10590467) to check/fix this.
@@ -45,15 +46,15 @@ PAUSE
 3. Move the JAR file to your Glowstone folder.
 4. Rename the JAR file to glowstone.jar
 5. Using a text editor like TextEdit, create a new start script (start.command) to launch the JAR:  
-<blockquote>
-<p>
+```bash
 #!/bin/bash  
 cd "$( dirname "$0" )"  
 java -Xmx1536M -XX:MaxPermSize=128M -jar glowstone.jar -o true  
-</p>
-</blockquote>
+```
 6. Open terminal and **type** (not enter) this command to give the script execute permissions:  
-`chmod a+x` 
+```bash
+chmod a+x
+```
 7. Drag start.command into the Terminal window. Confirm there is a space between chmod a+x and the start.command path.
 8. Double click the start.command file to start the server.
 
