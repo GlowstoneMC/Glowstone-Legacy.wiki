@@ -1,47 +1,21 @@
-The `glowstone.yml` file allows you to edit your server settings. It can be found by default in the `config` folder. 
+The `glowstone.yml` file allows you to edit your server settings. It can be found by default in the `config` directory in your server installation. 
 
 # Guide
 ## server
-### ip
-Default: blank  
-Type: string  
-Description: Binds an IP for the server to listen on.  
-### port
-Default: 25565  
-Type: integer (1-65534)  
-Description: The port the server is listening on  
-### name
-Default: Glowstone Server  
-Type: string  
-Description: The name of the server (displayed in queries)  
-### log-file
-Default: logs/log-%D.txt  
-Type: string (relative file path)  
-Description: Where the log is stored relative to the server folder  
-### online-mode
-Default: true  
-Type: boolean  
-Description: Checks players against Mojang's account database. Hackers with fake accounts can connect if this is false. Only disable this if you know what you are doing.  
-### max-players
-Default: 20  
-Type: integer (0-2147483647)  
-Description: The maximum number of players that can play on the server at the same time  
-### whitelisted
-Default: false  
-Type: boolean  
-Description: Enables a whitelist, only allows ops and those in white-list.json  
-### motd
-Default: Glowstone Server  
-Type: string (0-59 characters)  
-Description: Message shown in server list below the name  
-### shutdown-message
-Default: Server shutting down.  
-Type: string  
-Description: The kick message to players when the server is stopped.  
-### use-jline
-Default: true  
-Type: boolean  
-Description: Enables jline. Disable this if you're having compatibility issues with the console.  
+<table>
+<tr><th>Key</th><th>Type</th><th>Default</th><th>Description</th></tr>
+<tr><td>ip</td><td>string</td><td></td><td>Which interface the server should listen on, usually blank.</td></tr>
+<tr><td>port</td><td>integer</td><td>25565</td><td>The port the server should listen on.</td></tr>
+<tr><td>name</td><td>string</td><td>Glowstone Server</td><td>The server's name, used in queries.</td></tr>
+<tr><td>log-file</td><td>string</td><td>logs/log-%D.txt</td><td>Where the log is stored relative to the server folder.</td></tr>
+<tr><td>online-mode</td><td>boolean</td><td>true</td><td>Whether connecting players are authenticated. Only disable this if you know what you are doing.</td></tr>
+<tr><td>max-players</td><td>integer</td><td>20</td><td>The maximum number of players on the server.</td></tr>
+<tr><td>whitelisted</td><td>boolean</td><td>false</td><td>Whether the whitelist is enabled.</td></tr>
+<tr><td>motd</td><td>string</td><td>Glowstone Server</td><td>The message shown in the server list.</td></tr>
+<tr><td>shutdown-message</td><td>string</td><td>Server shutting down.</td><td>The message used to kick players when the server stops.</td></tr>
+<tr><td>use-jline</td><td>boolean</td><td>true</td><td>Whether the fancy console is enabled. Disable if you're having console problems.</td></tr>
+</table>
+
 ## folders
 ### plugins
 Default: plugins  
