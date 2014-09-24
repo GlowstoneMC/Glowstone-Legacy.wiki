@@ -16,6 +16,35 @@ The `glowstone.yml` file allows you to edit your server settings. It can be foun
 <tr><td>use-jline</td><td>boolean</td><td>true</td><td>Whether the fancy console is enabled. Disable if you're having console problems.</td></tr>
 </table>
 
+## game
+Used to configure gameplay settings.
+<table>
+<tr><th>Key</th><th>Type</th><th>Default</th><th>Description</th></tr>
+<tr><td>gamemode</td><td>string</td><td>SURIVAL</td><td>The default gamemode, one of SURVIVAL, CREATIVE, or ADVENTURE.</td></tr>
+<tr><td>gamemode-force</td><td>boolean</td><td>false</td><td>Whether players are forced to the default gamemode on join.</td></tr>
+<tr><td>difficulty</td><td>string</td><td>NORMAL</td><td>The difficulty, one of PEACEFUL, EASY, NORMAL, or HARD.</td></tr>
+<tr><td>hardcore</td><td>boolean</td><td>false</td><td>Whether hardcore mode (ban on death) is enabled.</td></tr>
+<tr><td>pvp</td><td>boolean</td><td>true</td><td>Whether player vs. player mode is enabled.</td></tr>
+<tr><td>max-build-height</td><td>integer</td><td>256</td><td>The maximum height at which players may build.</td></tr>
+<tr><td>announce-achievements</td><td>boolean</td><td>true</td><td>Whether achievements are announced in the chat.</td></tr>
+</table>
+
+## world
+Used to choose how the default worlds are configured. For advanced world configuration, a plugin such as Multiverse may be appropriate.
+<table>
+<tr><th>Key</th><th>Type</th><th>Default</th><th>Description</th></tr>
+<tr><td>name</td><td>string</td><td>world</td><td>The name of the main world.</td></tr>
+<tr><td>seed</td><td>string</td><td></td><td>The seed to use for the main world, or blank for random.</td></tr>
+<tr><td>level-type</td><td>string</td><td>DEFAULT</td><td>The world type to use for the main world, one of DEFAULT, FLAT, DEFAULT_1_1, LARGEBIOMES, or AMPLIFIED.</td></tr>
+<tr><td>spawn-radius</td><td>integer</td><td>16</td><td>The radius around a world's spawn point to protect from damage, or 0 to disable.</td></tr>
+<tr><td>view-distance</td><td>integer</td><td>8</td><td>The radius of the area of chunks to send to players.</td></tr>
+<tr><td>gen-structures</td><td>boolean</td><td>true</td><td>Whether structures (villages, strongholds, etc.) are generated.</td></tr>
+<tr><td>gen-settings</td><td>string</td><td></td><td>The settings string for the main world's generator.</td></tr>
+<tr><td>allow-nether</td><td>boolean</td><td>true</td><td>Whether a Nether is created by default.</td></tr>
+<tr><td>allow-end</td><td>boolean</td><td>true</td><td>Whether an End is created by default.</td></tr>
+<tr><td>keep-spawn-loaded</td><td>boolean</td><td>true</td><td>Whether chunks around world spawns are kept loaded by default.</td></tr>
+</table>
+
 ## folders
 <table>
 <tr><th>Key</th><th>Type</th><th>Default</th><th>Description</th></tr>
@@ -58,27 +87,7 @@ Default: false
 Default: glowstone
 ### rcon-port
 Default: 25575
-## world
-### name
-### seed
-### level-type
-### spawn-radius
-### view-distance
-### gen-structures
-### gen-settings
-### allow-nether
-### allow-end
-## game
-### gamemode
-### gamemode-force
-### hardcore
-### pvp
-### max-build-height
-### announce-achievements
-### allow-flight
-### command-blocks
-### resource-pack
-### snooper-enabled
+
 ## creatures
 ## enable
 ### monsters
