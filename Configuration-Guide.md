@@ -1,6 +1,6 @@
 The `glowstone.yml` file allows you to edit your server settings. It can be found by default in the `config` directory in your server installation. 
 
-# Guide
+# glowstone.yml
 ## server
 <table>
 <tr><th>Key</th><th>Type</th><th>Default</th><th>Description</th></tr>
@@ -17,60 +17,34 @@ The `glowstone.yml` file allows you to edit your server settings. It can be foun
 </table>
 
 ## folders
-### plugins
-Default: plugins  
-Type: string (relative folder)  
-Description: The folder plugins are read from  
-### update
-Default: update  
-Type: string (relative folder from plugins folder)  
-Description: On server start, jars are copied from here to the plugins folder if there is an existing jar by the same name in the plugins folder  
-### worlds
-Default: worlds  
-Type: string (relative folder)  
-Description: The folder worlds are read/generated in  
+<table>
+<tr><th>Key</th><th>Type</th><th>Default</th><th>Description</th></tr>
+<tr><td>plugins</td><td>string</td><td>plugins</td><td>The plugins directory relative to server root.</td></tr>
+<tr><td>update</td><td>string</td><td>update</td><td>The directory relative to 'plugins' to copy updates from on startup.</td></tr>
+<tr><td>worlds</td><td>string</td><td>worlds</td><td>The world container relative to server root.</td>
+</table>
+
 ## files
-### permissions
-Default: permissions.yml  
-Type: string (file name)  
-Description: The file name of your permissions file  
-### commands
-Default: commands.yml  
-Type: string (file name)  
-Description: The file name of your command aliases  
-### help
-Default: help.yml  
-Type: string (file name)  
-Description: The file name of your /help text file  
+All files are relative to the config directory.
+<table>
+<tr><th>Key</th><th>Type</th><th>Default</th><th>Description</th></tr>
+<tr><td>permissions</td><td>string</td><td>permissions.yml</td><td>The file to read custom permissions from.</td></tr>
+<tr><td>commands</td><td>string</td><td>commands.yml</td><td>The file to read command aliases from.</td></tr>
+<tr><td>help</td><td>string</td><td>help.yml</td><td>The file to read help topics from.</td></tr>
+</table>
+ 
 ## advanced
-### connection-throttle
-Default: 4000  
-Type: integer (milliseconds)  
-Description: How long a player has to wait before joining again  
-### idle-timeout
-Default: 0  
-Type: integer (seconds)  
-Description: How long until an AFK player is kicked  
-### warn-on-overload
-Default: true  
-Type: boolean  
-Description: Console shows "[WARNING] Can't keep up! Did the system time change, or is the server overloaded?" messages when lagging  
-### exact-login-location
-Default: false  
-Type: boolean  
-Description: Ignores block collision fixing attempts  
-### plugin-profiling
-Default: false  
-Type: boolean  
-Description: Enables /timings  
-### deprecated-verbose
-Default: false  
-Type: switch  
-Description: default warns console of plugins using deprecated methods unless the author marks it as ok, true always warns console of plugins using deprecated methods, false never warns console of plugins using deprecated methods  
-### compression-threshold
-Default: 256  
-Type: integer  
-Description: The minimum packet size that will be compressed. -1 to disable compression, 0 to compress everything  
+<table>
+<tr><th>Key</th><th>Type</th><th>Default</th><th>Description</th></tr>
+<tr><td>connection-throttle</td><td>integer</td><td>4000</td><td>Time in milliseconds a client must wait before reconnecting.</td><tr>
+<tr><td>idle-timeout</td><td>integer</td><td>0</td><td>How long until an AFK player is kicked (0 for never).</td></tr>
+<tr><td>warn-on-overload</td><td>boolean</td><td>true</td><td>Whether to show warnings if the server is overloaded.</td></tr>
+<tr><td>exact-login-location</td><td>boolean</td><td>false</td><td>Whether to skip fixing block collisions on player login.</td></tr>
+<tr><td>plugin-profiling</td><td>boolean</td><td>false</td><td>Whether the /timings command is enabled.</td></tr>
+<tr><td>deprecated-verbose</td><td>true, false, default</td><td>false</td><td>Whether to always, never, or only sometimes show deprecation warnings for plugins.</td></tr>
+<tr><td>compression-threshold</td><td>integer</td><td>256</td><td>The minimum packet size to compress. -1 to disable, 0 to compress everything.</td></tr>
+</table>
+
 ## extras
 ### query-enabled
 Default: false  
