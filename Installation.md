@@ -7,7 +7,7 @@ If you drop it in your current server folder, it will automatically migrate most
 ### Windows
 
 1. Install Java 7 or higher if you don't have it already from [here](https://www.java.com/en/download/). (verify Java is installed by running 'java -version' (without the quotes) in the Command Prompt.)
-2. Download the latest build of [Glowstone](http://ci.chrisgward.com/job/Glowstone/lastBuild/).
+2. Download the latest build of [Glowstone](http://www.glowstone.net/downloads/).
 3. Move the JAR file to your Glowstone folder.
 4. Rename the JAR file to glowstone.jar
 5. Using a text editor like Notepad, create a new start script (start.bat) to launch the JAR:  
@@ -21,7 +21,7 @@ PAUSE
 ### Linux
 
 1. Install Java 7 or higher if you don't have it already ([Ubuntu/apt-get](https://help.ubuntu.com/community/Java), [CentOS/yum](http://stackoverflow.com/a/20901970), [Arch/pacman](https://wiki.archlinux.org/index.php/Java)). (verify Java is installed by running 'java -version' (without the quotes) in the Terminal.)
-2. Download the latest build of [Glowstone](http://ci.chrisgward.com/job/Glowstone/lastBuild/).
+2. Download the latest build of [Glowstone](http://www.glowstone.net/downloads/).
 3. Move the JAR file to your Glowstone folder.
 4. Rename the JAR file to glowstone.jar
 5. Using a text editor like gedit, nano, vim, or emacs, create a new start script (start.sh) to launch the JAR:  
@@ -42,7 +42,7 @@ chmod +x start.
 
 ### Mac OS
 1. Install Java 7 or higher if you don't have it already from [here](https://www.java.com/en/download/). (verify Java is installed by running 'java -version' (without the quotes) in the Terminal.) Java 7 may not be automatically used in Terminal, though. Follow [these steps](https://gist.github.com/johan/10590467) to check/fix this.
-2. Download the latest build of [Glowstone](http://ci.chrisgward.com/job/Glowstone/lastBuild/).
+2. Download the latest build of [Glowstone](http://www.glowstone.net/downloads/).
 3. Move the JAR file to your Glowstone folder.
 4. Rename the JAR file to glowstone.jar
 5. Using a text editor like TextEdit, create a new start script (start.command) to launch the JAR:  
