@@ -18,6 +18,7 @@ Please check the for [open issues](https://github.com/SpaceManiac/Glowstone/issu
 * ChatGuard
 * NoSwear
 * PermissionsEx
+* VanishNoPacket
 
 # Partially working
 
@@ -65,9 +66,6 @@ Please check the for [open issues](https://github.com/SpaceManiac/Glowstone/issu
 * WorldGuard
   * **Problem:** Throws exceptions on every right click
   * **Developer:** [#265](https://github.com/GlowstoneMC/Glowstone/issues/265)
-* VanishNoPacket
-  * **Problem:** Fails silently
-  * **Developer:** Needs Visibility API - Bug: [#121](https://github.com/GlowstoneMC/Glowstone/issues/121)
 * ScoreboardStats
   * **Problem:** Needs scoreboard API
   * **Developer:** [#81](https://github.com/GlowstoneMC/Glowstone/issues/81)
