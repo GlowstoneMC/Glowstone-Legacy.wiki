@@ -14,6 +14,7 @@ The `glowstone.yml` file allows you to edit your server settings. It can be foun
 <tr><td>motd</td><td>string</td><td>Glowstone Server</td><td>The message shown in the server list.</td></tr>
 <tr><td>shutdown-message</td><td>string</td><td>Server shutting down.</td><td>The message used to kick players when the server stops.</td></tr>
 <tr><td>use-jline</td><td>boolean</td><td>true</td><td>Whether the fancy console is enabled. Disable if you're having console problems.</td></tr>
+<tr><td>snooper-enabled</td><td>boolean</td><td>false</td><td>Whether Minecraft stats reporting is enabled. Currently not implemented.</td></tr>
 </table>
 
 ## game
@@ -27,6 +28,9 @@ Used to configure gameplay settings.
 <tr><td>pvp</td><td>boolean</td><td>true</td><td>Whether player vs. player mode is enabled.</td></tr>
 <tr><td>max-build-height</td><td>integer</td><td>256</td><td>The maximum height at which players may build.</td></tr>
 <tr><td>announce-achievements</td><td>boolean</td><td>true</td><td>Whether achievements are announced in the chat.</td></tr>
+<tr><td>allow-flight</td><td>boolean</td><td>false</td><td>Whether flight prevention is disabled. Currently not implemented.</td></tr>
+<tr><td>command-blocks</td><td>boolean</td><td>false</td><td>Whether command blocks are enabled. Currently not implemented.</td></tr>
+<tr><td>resource-pack</td><td>string</td><td></td><td>The URL of the resource pack to send to clients by default.</tr></td>
 </table>
 
 ## world
@@ -63,6 +67,7 @@ All files are relative to the config directory.
 </table>
  
 ## advanced
+Advanced server configuration options.
 <table>
 <tr><th>Key</th><th>Type</th><th>Default</th><th>Description</th></tr>
 <tr><td>connection-throttle</td><td>integer</td><td>4000</td><td>Time in milliseconds a client must wait before reconnecting.</td><tr>
@@ -75,35 +80,19 @@ All files are relative to the config directory.
 </table>
 
 ## extras
-### query-enabled
-Default: false  
-### query-port
-Default: 25614
-### query-plugins
-Default: true
-### rcon-enabled
-Default: false
-### rcon-password
-Default: glowstone
-### rcon-port
-Default: 25575
+Extra services which Glowstone can optionally provide.
+<table>
+<tr><th>Key</th><th>Type</th><th>Default</th><th>Description</th></tr>
+<tr><td>query-enabled</td><td>boolean</td><td>false</td><td>Whether the [query](http://wiki.vg/Query) server is enabled.</td></tr>
+<tr><td>query-port</td><td>integer</td><td>25614</td><td>The port the query server runs on.</td></tr>
+<tr><td>query-plugins</td><td>boolean</td><td>true</td><td>Whether the query response includes plugin info.</td></tr>
+<tr><td>rcon-enabled</td><td>boolean</td><td>false</td><td>Whether the [RCON](http://wiki.vg/Rcon) server is enabled. Currently not implemented.</td></tr>
+<tr><td>rcon-password</td><td>string</td><td>glowstone</td><td>The RCON password.</td></tr>
+<tr><td>rcon-port</td><td>integer</td><td>25575</td><td>The port the RCON server runs on.</td></tr>
+</table>
 
 ## creatures
-## enable
-### monsters
-### animals
-### npcs
-## limit
-### monsters
-### animals
-### water
-### ambient
-## ticks
-### monsters
-### animal
+Used to control mob spawn limits. Currently not implemented.
+
 ## database
-### driver
-### url
-### username
-### password
-### isolation
+Used to control the database engine used by some plugins. See [[Library Management]] to enable MySQL/Sqlite.
