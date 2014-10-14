@@ -46,8 +46,6 @@ Please check the for [open issues](https://github.com/SpaceManiac/Glowstone/issu
   * **Workaround:** Needs sqlite-jdbc, see [[Library Management]]
   * **Developer:** (no specific bugs filed yet)
 * FirstJoinPlus
-  * **Problem:** Potion effects don't work
-  * **Developer:**  [#295](https://github.com/GlowstoneMC/Glowstone/issues/295)
   * **Problem:** Fireworks don't work
   * **Developer:** [#139](https://github.com/GlowstoneMC/Glowstone/issues/139)
 * AuthMe
