@@ -27,4 +27,4 @@
 * Server side lighting
 * Losing items on death
 * Block drops
-* Block support for blocks listed in #325
+* Block support for blocks listed in [#325](https://github.com/GlowstoneMC/Glowstone/issues/325)
