@@ -13,12 +13,16 @@
 ### In-Progress (beta) features:
 
 * Spectator Gamemode (gamemode 3)
+* Inventory and Crafting
+* Block physics
 
 ### Features to add:
 
-* Add 1.8 crafting and smelting recipes.
+* 1.8 crafting and smelting recipes.
 * Redstone Support
 * Player Damage
 * Block sound effects
 * Block placement (stairs, etc.)
 * Minecraft 1.8 protocol
+* Server side lighting
+* Losing items on death
