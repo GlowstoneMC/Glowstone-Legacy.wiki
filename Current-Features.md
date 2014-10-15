@@ -16,6 +16,7 @@
 * Inventory and Crafting
 * Block physics
 * World generation
+* Minecraft 1.8 protocol
 
 ### Features to add:
 
@@ -24,7 +25,6 @@
 * Player Damage
 * Block sound effects
 * Block placement (stairs, etc.)
-* Minecraft 1.8 protocol
 * Server side lighting
 * Losing items on death
 * Block drops
