@@ -26,3 +26,4 @@
 * Minecraft 1.8 protocol
 * Server side lighting
 * Losing items on death
+* Block drops
