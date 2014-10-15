@@ -15,6 +15,7 @@
 * Spectator Gamemode (gamemode 3)
 * Inventory and Crafting
 * Block physics
+* World generation
 
 ### Features to add:
 
@@ -28,3 +29,4 @@
 * Losing items on death
 * Block drops
 * Block support for blocks listed in [#325](https://github.com/GlowstoneMC/Glowstone/issues/325)
+* Ability to put items in chests
