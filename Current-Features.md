@@ -27,3 +27,4 @@
 * Server side lighting
 * Losing items on death
 * Block drops
+* Block support for blocks listed in #325
