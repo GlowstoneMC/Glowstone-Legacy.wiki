@@ -17,4 +17,7 @@
 ### Features to add:
 
 * Add 1.8 crafting and smelting recipies.
-* 
+* Redstone Support
+* Player Damage
+* Block sound effects
+* Block placement (stairs, etc.)
