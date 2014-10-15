@@ -9,6 +9,5 @@
 * Many of the advanced API features of Bukkit.
 
 ### In-Progress (beta) features:
-* (placeholder)
+
 ### Features to add at some point:
-* (placeholder)
