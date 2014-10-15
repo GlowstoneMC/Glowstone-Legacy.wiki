@@ -9,6 +9,7 @@
 * Many of the advanced API features of Bukkit.
 * Server query support.
 * UUID Support
+* Daylight Sensor inversion
 
 ### In-Progress (beta) features:
 
@@ -17,6 +18,7 @@
 * Block physics
 * World generation
 * Minecraft 1.8 protocol
+* Dispencers, droppers, hoppers, furnaces, levers, Enderchest, Log, Hay block, Quartz block (placement)
 
 ### Features to add:
 
@@ -24,9 +26,18 @@
 * Redstone Support
 * Player Damage
 * Block sound effects
-* Block placement (stairs, etc.)
 * Server side lighting
 * Losing items on death
 * Block drops
 * Block support for blocks listed in [#325](https://github.com/GlowstoneMC/Glowstone/issues/325)
 * Ability to put items in chests
+* Beacons
+* Flint and Steel
+* Proper rails placement
+* Block Updates
+* Leather armor metadata
+* Living Entities
+* TNT
+* Eating
+* Scoreboards
+* Jukeboxes w/ Disks
