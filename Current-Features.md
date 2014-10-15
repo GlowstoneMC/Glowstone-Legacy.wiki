@@ -7,7 +7,14 @@
 * World weather (rain, thunder/lightning).
 * Op, ban, IP ban, and whitelist support.
 * Many of the advanced API features of Bukkit.
+* Server query support.
+* UUID Support
 
 ### In-Progress (beta) features:
 
-### Features to add at some point:
+* Spectator Gamemode (gamemode 3)
+
+### Features to add:
+
+* Add 1.8 crafting and smelting recipies.
+* 
