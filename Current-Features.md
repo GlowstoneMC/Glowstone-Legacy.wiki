@@ -10,6 +10,7 @@
 * Server query support.
 * UUID Support
 * Daylight Sensor inversion
+* 1.8 crafting and smelting recipes.
 
 ### In-Progress (beta) features:
 
@@ -22,7 +23,6 @@
 
 ### Features to add:
 
-* 1.8 crafting and smelting recipes.
 * Redstone Support
 * Player Damage
 * Block sound effects
