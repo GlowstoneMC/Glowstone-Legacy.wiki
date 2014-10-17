@@ -20,11 +20,12 @@
 * World generation
 * Minecraft 1.8 protocol
 * Dispencers, droppers, hoppers, furnaces, levers, Enderchest, Log, Hay block, Quartz block (placement)
+* Player Damage
+* Nether/End Portals
 
 ### Features to add:
 
 * Redstone Support
-* Player Damage
 * Block sound effects
 * Server side lighting
 * Losing items on death
