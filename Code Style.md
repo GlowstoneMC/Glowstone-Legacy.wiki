@@ -10,6 +10,7 @@ This page documents code style guidelines. For general contributing guidelines, 
 * No 80 character line limit or 'weird' midstatement newlines.
 * Avoid nested code structures.
 * All files must end with a new line.
+* Use import * if you import 4 or more classes from the same package.
 
 Javadoc guidelines (not completely strict):
 * `@Override` methods should not have docs. They inherit their parent's docs.
