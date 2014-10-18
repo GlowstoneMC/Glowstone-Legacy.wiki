@@ -8,7 +8,13 @@ Basically, you need to add jars to the classpath. The general format for this is
 java -cp glowstone.jar:library1.jar:library2.jar net.glowstone.GlowServer
 ```
 
-Where "glowstone.jar" is what would be in the -jar parameter before, and library1.jar / library2.jar are two optional libraries. You can add as many libraries as you want, just separate their names with colons or semicolons (depends on the system). **On Windows**, use `;` instead of `:` to separate file names.
+**On Windows**, use `;` instead of `:` to separate file names.
+
+```
+java -cp glowstone.jar;library1.jar;library2.jar net.glowstone.GlowServer
+```
+
+Where "glowstone.jar" is what would be in the -jar parameter before, and library1.jar / library2.jar are two optional libraries. You can add as many libraries as you want, just separate their names with colons or semicolons (depends on the system). 
 
 ## log4j2
 
