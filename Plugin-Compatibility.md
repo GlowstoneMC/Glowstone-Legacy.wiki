@@ -1,11 +1,9 @@
-Keep in mind that any plugin using CraftBukkit (`org.bukkit.craftbukkit`) or Minecraft (`net.minecraft.server`) calls may not work, as these are not in Glowstone.
-Glowstone should have compatibility with all plugins that only use Bukkit calls, although features may not be implemented in Glowstone, yet.
-
-# Plugin Compatibility List
-
 We're now managing the list of compatible plugins in a spreadsheet, to make contributions easier.
 
 **[Link to the plugin compatibility list itself](http://goo.gl/JH5wwQ)**
+
+Keep in mind that any plugin using CraftBukkit (`org.bukkit.craftbukkit`) or Minecraft (`net.minecraft.server`) calls may not work, as these are not in Glowstone.
+Glowstone should have compatibility with all plugins that only use Bukkit calls, although features may not be implemented in Glowstone, yet.
 
 # We need your help!
 
