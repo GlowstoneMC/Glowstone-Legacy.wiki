@@ -2,6 +2,8 @@ We're now managing the list of compatible plugins in a spreadsheet, to make cont
 
 **[Link to the plugin compatibility list itself](http://goo.gl/JH5wwQ)**
 
+(And the [submissions form](http://goo.gl/forms/E8b3nmWAZw))
+
 Keep in mind that any plugin using CraftBukkit (`org.bukkit.craftbukkit`) or Minecraft (`net.minecraft.server`) calls may not work, as these are not in Glowstone.
 Glowstone should have compatibility with all plugins that only use Bukkit calls, although features may not be implemented in Glowstone, yet.
 
@@ -11,7 +13,7 @@ At the moment of this writing this list is covering a very tiny fraction of the 
 
 There's a few ways to submit entries:
 
- * You can also [submit anonymously through this form](http://goo.gl/forms/E8b3nmWAZw) - these get added to the "form responses" sheet which we'll gradually sort.
+ * You can [submit anonymously through this form](http://goo.gl/forms/E8b3nmWAZw) - these get added to the "form responses" sheet which we'll gradually sort.
  * You can get edit access by PMing your email address to 'dx' on irc.
  * If you need to comment on existing entries, you can do `right click -> insert comment` as an anonymous viewer
 
