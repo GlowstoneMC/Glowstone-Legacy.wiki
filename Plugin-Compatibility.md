@@ -1,90 +1,43 @@
 Keep in mind that any plugin using CraftBukkit (`org.bukkit.craftbukkit`) or Minecraft (`net.minecraft.server`) calls may not work, as these are not in Glowstone.
 Glowstone should have compatibility with all plugins that only use Bukkit calls, although features may not be implemented in Glowstone, yet.
 
-Feel free to list and add comments on compatibility of [Bukkit plugins](http://plugins.bukkit.org/).   
-Please check the for [open issues](https://github.com/SpaceManiac/Glowstone/issues) and link or [create](https://github.com/GlowstoneMC/Glowstone/wiki/Opening-Tickets) as needed.
+# Plugin Compatibility List
 
-# Working
+We're now managing the list of compatible plugins in a spreadsheet, to make contributions easier.
 
-* Essentials
-* MultiverseCore
-* Parchment
-* WorldEdit
-* LWC
-* CraftIRC
-* Herochat
-* AnHeroBridge
-* Vault
-* ChatGuard
-* NoSwear
-* PermissionsEx
-* VanishNoPacket
+**[Link to the plugin compatibility list itself](http://goo.gl/JH5wwQ)**
 
-# Partially working
+# We need your help!
 
-* GroupManager
-  * **Problem:** Does not support prefixes and does not detect default world
-  * **Developer:** (needs ticket!)
-  * **Problem:** Does not detect default world
-  * **Workaround:** create a server.properties in the server root with 'level-name' set to your default world
-  * **Developer:** (needs ticket!)
-* CommandHelper
-  * **Problem:** Lots of API calls fail due to API incompleteness.
-  * **Developer:** (needs ticket!)
-* ClearLagg
-  * **Problem:** `/lagg area <radius>` says `Thats not an integer`. Everything else *seems* to work 
-  * **Developer:** Bug: [#261](https://github.com/GlowstoneMC/Glowstone/issues/261)
-* SkyWars
-  * **Problem:** Items with enchantments can't be used in kits
-  * **Developer:** `org.bukkit.enchantments.Enchantment.getByName(String)` always returns null. Bug: [#262](https://github.com/GlowstoneMC/Glowstone/issues/262)
-  * **Problem:** If the server stops when there are games running, people aren't teleported back
-  * **Workaround:** Cancel all games before stopping server
-  * **Developer:** PlayerQuitEvents aren't called when shutting down. (needs ticket!)
-* CoreProtect
-  * **Problem:** Some events may not logged. Container transactions (chests) and sign editing are missing. Main ones seem to work: block break, place, chat/commands.
-  * **Developer:** (no specific bugs filed yet)
-* FirstJoinPlus
-  * **Problem:** Fireworks don't work
-  * **Developer:** [#139](https://github.com/GlowstoneMC/Glowstone/issues/139)
-* AuthMe
-  * **Problem:** ForceSingleSession setting will prevent all users from logging in
-  * **Workaround:** Disable that setting.
-  * **Developer:** [#296](https://github.com/GlowstoneMC/Glowstone/issues/296)
-  * **Problem:** Does not block player movement before login
-  * **Developer:** [#222](https://github.com/GlowstoneMC/Glowstone/issues/222)
+At the moment of this writing this list is covering a very tiny fraction of the bukkit plugins, so all submissions will be highly appreciated. It's a good way to contribute to the project which requires no coding experience at all.
 
-# Not working
+There's a few ways to submit entries:
 
-* Skript
-  * **Problem:** Loads but does not work right 
-  * **Workaround:** Use [Parchment](http://dev.bukkit.org/bukkit-plugins/parchment/) instead
-  * **Developer:** (needs ticket!)
-* WorldGuard
-  * **Problem:** Throws exceptions on every right click
-  * **Developer:** [#265](https://github.com/GlowstoneMC/Glowstone/issues/265)
-* ScoreboardStats
-  * **Problem:** Needs scoreboard API
-  * **Developer:** [#81](https://github.com/GlowstoneMC/Glowstone/issues/81)
-* TNTSweeper v1.0b
-  * **Problem:** ???
-  * **Developer:** [#310](https://github.com/GlowstoneMC/Glowstone/issues/310) [#311](https://github.com/GlowstoneMC/Glowstone/issues/311)
+ * You can also [submit anonymously through this form](http://goo.gl/forms/E8b3nmWAZw) - these get added to the "form responses" sheet which we'll gradually sort.
+ * You can get edit access by PMing your email address to 'dx' on irc.
+ * If you need to comment on existing entries, you can do `right click -> insert comment` as an anonymous viewer
 
-## Not working due to missing dependencies
+## How to add plugins to the list
 
-See [[Library Management]] on how to make these plugins work. Bug [#143](https://github.com/GlowstoneMC/Glowstone/issues/143)
+* Find bukkit plugins sorted by popularity [here](http://www.curse.com/bukkit-plugins/minecraft)
+    * You can pick anything you want, but popular stuff means it will be more useful to list it here
+    * Alternatively, if you own a server or know someone who owns a server, drop all their plugins in glowstone, and see how many of them break.
+* Download, install.
+* Test as much functionality as possible out of each plugin
+* Fill the form
+* [Submit issues](https://github.com/GlowstoneMC/Glowstone/wiki/Opening-Tickets) to our tracker if you've found bugs (check for [open issues](https://github.com/SpaceManiac/Glowstone/issues) first)
 
-* CoreProtect (sqlite-jdbc)
-* SimpleSpawnLite (sqlite-jdbc)
-* PlayTime (sqlite-jdbc)
-* ChestShop (log4j)
-* NPlugins suite (log4j) (See [NP-230](http://jira.ribesg.fr/browse/NP-230))
-* ScoreboardStats (sqlite-jdbc)
+## How to decide the "status"
 
-## Plugins that require craftbukkit / net.minecraft.server
+* `YES` - If you find no issues
+* `KINDA` - If you find any kind of issue that still lets people use the important parts of the plugin
+* `NO` - If you find issues that stop the important stuff from working.
+* `NMS/CB` - If you get errors about craftbukkit or net.minecraft.server
+* Read [[Library Management]] if you get errors about log4j2 or sqlite-jdbc or mysql-connector.
 
-* Dynmap
-  * Is being updated to support Glowstone, see commits [551f35](https://github.com/webbukkit/dynmap/commit/551f35f3f90038612393b387f26efb1cafd0373f) and [ac0f75](https://github.com/webbukkit/dynmap/commit/ac0f756faede7b105cd19f22b01ece7d1accada3)
-* ProtocolLib - Bug [#144](https://github.com/GlowstoneMC/Glowstone/issues/144)
-* OpenInv
-* Factions
-* EchoPet
+
+## About plugins that depend on each other
+
+Test all of them, add all of them to the list!
+
+If a plugin doesn't do anything interesting by itself but doesn't cause issues either, mark it as working. There's a few like that in the list already. For example: craftirc + herochat + anherobridge + vault, all those work together
