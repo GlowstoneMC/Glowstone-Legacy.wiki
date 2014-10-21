@@ -41,6 +41,8 @@ chmod +x start.
 ```
 
 ### Mac OS
+**For those who prefer video instructions: https://www.youtube.com/watch?v=eriTkJiYsYg**
+
 1. Install Java 7 or higher if you don't have it already from [here](https://www.java.com/en/download/). (verify Java is installed by running 'java -version' (without the quotes) in the Terminal.) Java 7 may not be automatically used in Terminal, though. Follow [these steps](https://gist.github.com/johan/10590467) to check/fix this.
 2. Download the latest build of [Glowstone](http://www.glowstone.net/downloads/).
 3. Move the JAR file to your Glowstone folder.
