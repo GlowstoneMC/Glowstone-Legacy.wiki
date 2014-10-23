@@ -11,6 +11,7 @@
 * UUID Support
 * Daylight Sensor inversion
 * 1.8 crafting and smelting recipes.
+* Buckets
 
 ### In-Progress (beta) features:
 
