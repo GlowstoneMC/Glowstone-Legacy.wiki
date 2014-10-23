@@ -23,6 +23,7 @@
 * Dispencers, droppers, hoppers, furnaces, levers, Enderchest, Log, Hay block, Quartz block (placement)
 * Player Damage
 * Nether/End Portals
+* Farming
 
 ### Features to add:
 
