@@ -27,6 +27,7 @@
 
 ### Features to add:
 
+This is not an exhaustive list of unimplemented features, just a small subset of things that are to be worked on.
 * Redstone Support
 * Block sound effects
 * Server side lighting
