@@ -4,6 +4,7 @@ Using Glowstone:
 
 * [[Installation]]
 * [[Configuration Guide]]
+* [[Current Features]]
 * [[Plugin Compatibility]]
 * [[Library Management]]
 
