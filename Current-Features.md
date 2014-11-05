@@ -27,6 +27,7 @@ Technical features:
 * [Block physics](https://github.com/GlowstoneMC/Glowstone/pull/249)
 * [Skulls](https://github.com/GlowstoneMC/Glowstone/pull/267)
 * [Entities](https://github.com/GlowstoneMC/Glowstone/pull/282)
+* [TNT / Explosions](https://github.com/GlowstoneMC/Glowstone/pull/284)
 * [Banners](https://github.com/GlowstoneMC/Glowstone/pull/360)
 * [Bonemeal](https://github.com/GlowstoneMC/Glowstone/pull/432)
 * [Redstone](https://github.com/GlowstoneMC/Glowstone/pull/436)
