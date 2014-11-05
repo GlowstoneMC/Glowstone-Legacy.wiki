@@ -11,6 +11,7 @@ In the meantime, visit our IRC at `#glowstone` on `irc.esper.net`.
 ## Getting Started
 * [[Installation]]
 * [[Plugin Compatibility]]
+* [[Current Features]]
 
 ## Using Glowstone
 * [[Configuration Guide]]
