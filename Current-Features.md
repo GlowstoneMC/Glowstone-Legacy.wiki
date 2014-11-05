@@ -22,21 +22,24 @@ Technical features:
 * "Query" protocol support (UDP)
 * BungeeCord integration.
 
-### In-Progress (beta) features:
+### In-Progress features
 
-* Spectator Gamemode (gamemode 3)
-* Inventory and Crafting
-* Block physics
-* World generation
-* Minecraft 1.8 protocol
-* Dispencers, droppers, hoppers, furnaces, levers, Enderchest, Log, Hay block, Quartz block (placement)
-* Player Damage
-* Nether/End Portals
-* Farming
+* [Block physics](https://github.com/GlowstoneMC/Glowstone/pull/249)
+* [Skulls](https://github.com/GlowstoneMC/Glowstone/pull/267)
+* [Entities](https://github.com/GlowstoneMC/Glowstone/pull/282)
+* [Banners](https://github.com/GlowstoneMC/Glowstone/pull/360)
+* [Bonemeal](https://github.com/GlowstoneMC/Glowstone/pull/432)
+* [Redstone](https://github.com/GlowstoneMC/Glowstone/pull/436)
+* [Noteblocks and jukeboxes](https://github.com/GlowstoneMC/Glowstone/pull/444)
+* [Scoreboards](https://github.com/GlowstoneMC/Glowstone/pull/459)
+* [Melee/PVP Damage](https://github.com/GlowstoneMC/Glowstone/pull/461)
+* [RCon](https://github.com/GlowstoneMC/Glowstone/pull/464)
+* [Flower pots](https://github.com/GlowstoneMC/Glowstone/pull/477)
 
 ### Features to add:
 
 This is not an exhaustive list of unimplemented features, just a small subset of things that are to be worked on.
+
 * Redstone Support
 * Block sound effects
 * Server side lighting
