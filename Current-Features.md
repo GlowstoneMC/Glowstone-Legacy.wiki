@@ -22,6 +22,20 @@ Technical features:
 * "Query" protocol support (UDP)
 * BungeeCord integration.
 
+### Notable missing features or bugs
+
+* [Mobs / entities](https://github.com/GlowstoneMC/Glowstone/issues/139)
+* [Redstone](https://github.com/GlowstoneMC/Glowstone/issues/116) (including levers, doors, pistons, etc)
+* [Block physics](https://github.com/GlowstoneMC/Glowstone/issues/40) (Falling sand/gravel, flowing water/lava)
+* [Item pickups](https://github.com/GlowstoneMC/Glowstone/issues/4) (they go directly to your inventory)
+* [Lighting is client-side](https://github.com/GlowstoneMC/Glowstone/issues/100) (may have some glitches)
+* [Most damage sources](https://github.com/GlowstoneMC/Glowstone/issues/203)
+* [Food/hunger](https://github.com/GlowstoneMC/Glowstone/issues/448)
+* [Experience](https://github.com/GlowstoneMC/Glowstone/issues/456)
+* [Some item placement issues](https://github.com/GlowstoneMC/Glowstone/issues/119) (such as doors - only the upper half is shown)
+* [Some block interaction issues](https://github.com/GlowstoneMC/Glowstone/issues/325)
+* [Smelting in furnace, brewing potions, enchanting](https://github.com/GlowstoneMC/Glowstone/issues/1)
+
 ### In-Progress features
 
 * [Block physics](https://github.com/GlowstoneMC/Glowstone/pull/249)
@@ -36,25 +50,3 @@ Technical features:
 * [Melee/PVP Damage](https://github.com/GlowstoneMC/Glowstone/pull/461)
 * [RCon](https://github.com/GlowstoneMC/Glowstone/pull/464)
 * [Flower pots](https://github.com/GlowstoneMC/Glowstone/pull/477)
-
-### Features to add:
-
-This is not an exhaustive list of unimplemented features, just a small subset of things that are to be worked on.
-
-* Redstone Support
-* Block sound effects
-* Server side lighting
-* Losing items on death
-* Block drops
-* Block support for blocks listed in [#325](https://github.com/GlowstoneMC/Glowstone/issues/325)
-* Ability to put items in chests
-* Beacons
-* Flint and Steel
-* Proper rails placement
-* Block Updates
-* Leather armor metadata
-* Living Entities
-* TNT
-* Eating
-* Scoreboards
-* Jukeboxes w/ Disks
