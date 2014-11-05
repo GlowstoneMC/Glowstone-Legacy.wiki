@@ -1,17 +1,26 @@
-### Working features:
+### Working features
 
-* World loading, saving, and streaming to players.
-* Player interaction with the world (building, digging).
-* Somewhat-complete inventory support.
-* A simple world generator (support for others through Bukkit).
-* World weather (rain, thunder/lightning).
-* Op, ban, IP ban, and whitelist support.
-* Many of the advanced API features of Bukkit.
-* Server query support.
-* UUID Support
-* Daylight Sensor inversion
-* 1.8 crafting and smelting recipes.
+Gameplay features:
+
+* Minecraft 1.8 support
+* All creative mode features, such as placing blocks, destroying blocks.
+* Some survival mode features, such as crafting.
+* Minimal damage handling - only drowning.
+* A simple world generator (support for others through Bukkit)
+* "Nether" and "The end"
+* Basic farming
+
+<!-- maybe not worth mentioning:
 * Buckets
+* Weather
+-->
+
+Technical features:
+
+* Pure bukkit plugin support
+* All the commands supported by vanilla/bukkit (op, ban, whitelist, etc)
+* "Query" protocol support (UDP)
+* BungeeCord integration.
 
 ### In-Progress (beta) features:
 
