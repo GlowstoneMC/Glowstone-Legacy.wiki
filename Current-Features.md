@@ -1,52 +1,31 @@
-### Working features
+### Currently implemented features
 
 Gameplay features:
 
-* Minecraft 1.8 support
-* All creative mode features, such as placing blocks, destroying blocks.
-* Some survival mode features, such as crafting.
-* Minimal damage handling - only drowning.
-* A simple world generator (support for others through Bukkit)
-* "Nether" and "The end"
-* Basic farming
-
-<!-- maybe not worth mentioning:
-* Buckets
-* Weather
-* Skulls
--->
+* Minecraft 1.8 clients can connect
+  * Some 1.8 features are not implemented, such as spectator mode
+* Crafting
+* Basic block placement/breaking (some known sound issues)
+* Drowning (other damage sources not yet implemented)
+* Simple, basic, world generator (Bukkit plugins can change the generator)
+* Nether and End support
+* Basic farming support (crops do not grow)
+* Many items functional (such as buckets, mob/player heads, etc)
 
 Technical features:
 
-* Pure bukkit plugin support
-* All the commands supported by vanilla/bukkit (op, ban, whitelist, etc)
-* "Query" protocol support (UDP)
+* Bukkit plugin support (known plugin support can be found [here](https://github.com/GlowstoneMC/Glowstone/wiki/Plugin-Compatibility))
+* All the commands supported by vanilla/Bukkit (op, ban, whitelist, etc)
+   * Some commands may still cause issues however, such as `/give` - they execute though!
+* Query protocol support (UDP)
 * Remote console support (RCon)
-* BungeeCord integration.
+* BungeeCord support
 
-### Notable missing features or bugs
+### Bugs and missing features
 
-* [Mobs / entities](https://github.com/GlowstoneMC/Glowstone/issues/139)
-* [Redstone](https://github.com/GlowstoneMC/Glowstone/issues/116) (including levers, doors, pistons, etc)
-* [Block physics](https://github.com/GlowstoneMC/Glowstone/issues/40) (Falling sand/gravel, flowing water/lava)
-* [Item pickups](https://github.com/GlowstoneMC/Glowstone/issues/4) (they go directly to your inventory)
-* [Lighting is client-side](https://github.com/GlowstoneMC/Glowstone/issues/100) (may have some glitches)
-* [Most damage sources](https://github.com/GlowstoneMC/Glowstone/issues/203)
-* [Food/hunger](https://github.com/GlowstoneMC/Glowstone/issues/448)
-* [Experience](https://github.com/GlowstoneMC/Glowstone/issues/456)
-* [Some item placement issues](https://github.com/GlowstoneMC/Glowstone/issues/119) (such as doors - only the upper half is shown)
-* [Some block interaction issues](https://github.com/GlowstoneMC/Glowstone/issues/325)
-* [Smelting in furnace, brewing potions, enchanting](https://github.com/GlowstoneMC/Glowstone/issues/1)
+* Known bugs can be found [here](https://github.com/GlowstoneMC/Glowstone/issues?q=is%3Aopen+is%3Aissue+label%3ABug)
+* Known missing features can be found [here](https://github.com/GlowstoneMC/Glowstone/issues?q=is%3Aopen+is%3Aissue+label%3AFeature)
 
-### In-Progress features
+### Features to be fixed / implemented
 
-* [Block physics](https://github.com/GlowstoneMC/Glowstone/pull/249)
-* [Entities](https://github.com/GlowstoneMC/Glowstone/pull/282)
-* [TNT / Explosions](https://github.com/GlowstoneMC/Glowstone/pull/284)
-* [Banners (only crafting missing)](https://github.com/GlowstoneMC/Glowstone/pull/445)
-* [Bonemeal](https://github.com/GlowstoneMC/Glowstone/pull/432)
-* [Redstone](https://github.com/GlowstoneMC/Glowstone/pull/436)
-* [Noteblocks and jukeboxes](https://github.com/GlowstoneMC/Glowstone/pull/444)
-* [Scoreboards](https://github.com/GlowstoneMC/Glowstone/pull/459)
-* [Melee/PVP Damage](https://github.com/GlowstoneMC/Glowstone/pull/461)
-* [Flower pots](https://github.com/GlowstoneMC/Glowstone/pull/477)
+Please visit the list of [open pull requests](https://github.com/GlowstoneMC/Glowstone/pulls?q=is%3Aopen+is%3Apr).
