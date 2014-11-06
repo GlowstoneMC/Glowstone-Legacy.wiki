@@ -87,9 +87,10 @@ Extra services which Glowstone can optionally provide.
 <tr><td>query-enabled</td><td>boolean</td><td>false</td><td>Whether the <a href="http://wiki.vg/Query">query</a> server is enabled.</td></tr>
 <tr><td>query-port</td><td>integer</td><td>25614</td><td>The port the query server runs on.</td></tr>
 <tr><td>query-plugins</td><td>boolean</td><td>true</td><td>Whether the query response includes plugin info.</td></tr>
-<tr><td>rcon-enabled</td><td>boolean</td><td>false</td><td>Whether the <a href="http://wiki.vg/Rcon">rcon</a> server is enabled. Currently not implemented.</td></tr>
+<tr><td>rcon-enabled</td><td>boolean</td><td>false</td><td>Whether the <a href="http://wiki.vg/Rcon">rcon</a> server is enabled.</td></tr>
 <tr><td>rcon-password</td><td>string</td><td>glowstone</td><td>The rcon password.</td></tr>
 <tr><td>rcon-port</td><td>integer</td><td>25575</td><td>The port the rcon server runs on.</td></tr>
+<tr><td>rcon-colors</td><td>boolean</td><td>true</td><td>Whether the server should send color-codes to the rcon client.</td></tr>
 </table>
 
 ## creatures
