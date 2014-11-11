@@ -16,6 +16,7 @@ If you drop it in your current server folder, it will automatically migrate most
 java -Xmx1536M -XX:MaxPermSize=128M -jar glowstone.jar  
 PAUSE
 ```
+
 6. Double click the start.bat file.
 
 ### Linux
