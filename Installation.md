@@ -3,6 +3,12 @@
 Installing Glowstone is as easy as installing any other server software.
 If you drop it in your current server folder, it will automatically migrate most settings to Glowstone.
 
+
+***
+![dev note](http://i.turt2live.com/jxSJ.png)
+***
+
+
 ## Installation
 ### Windows
 
@@ -11,6 +17,7 @@ If you drop it in your current server folder, it will automatically migrate most
 3. Move the JAR file to your Glowstone folder.
 4. Rename the JAR file to glowstone.jar
 5. Using a text editor like Notepad, create a new start script (start.bat) to launch the JAR:  
+
 ```batch
 @echo off  
 java -Xmx1536M -XX:MaxPermSize=128M -jar glowstone.jar  
