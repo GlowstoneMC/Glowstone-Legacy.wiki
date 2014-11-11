@@ -3,11 +3,7 @@
 Installing Glowstone is as easy as installing any other server software.
 If you drop it in your current server folder, it will automatically migrate most settings to Glowstone.
 
-
-***
 ![dev note](http://i.turt2live.com/jxSJ.png)
-***
-
 
 ## Installation
 ### Windows
