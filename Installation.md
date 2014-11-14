@@ -3,7 +3,7 @@
 Installing Glowstone is as easy as installing any other server software.
 If you drop it in your current server folder, it will automatically migrate most settings to Glowstone.
 
-![dev note](http://i.turt2live.com/pp1Q.png)
+![dev note](http://i.turt2live.com/HeXm.png)
 
 ## Installation
 ### Windows
@@ -16,7 +16,7 @@ If you drop it in your current server folder, it will automatically migrate most
 
 ```batch
 @echo off  
-java -Xmx1536M -XX:MaxPermSize=128M -jar glowstone.jar  
+java -Xmx1536M -XX:MaxPermSize=128M -jar glowstone.jar -o true
 PAUSE
 ```
 
@@ -33,7 +33,7 @@ PAUSE
 #!/bin/sh  
 BINDIR=$(dirname "$(readlink -fn "$0")")  
 cd "$BINDIR"  
-java -Xmx1536M -XX:MaxPermSize=128M -jar glowstone.jar  
+java -Xmx1536M -XX:MaxPermSize=128M -jar glowstone.jar -o true
 ```
 6. Open terminal, go to your Glowstone folder and enter this command to give the script execute permissions:  
 ```bash
