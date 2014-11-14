@@ -37,7 +37,7 @@ java -Xmx1536M -XX:MaxPermSize=128M -jar glowstone.jar
 ```
 6. Open terminal, go to your Glowstone folder and enter this command to give the script execute permissions:  
 ```bash
-chmod +x start.
+chmod +x start.sh
 ``` 
 7. Enter this command in the terminal to start the server:  
 ```bash
