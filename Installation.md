@@ -73,4 +73,4 @@ If you can't access your server from your IP, make sure you have port forwarded 
 By default, all configuration files are in the config folder of your Glowstone directory.
 
 ## Plugins
-Most [Bukkit plugins](http://plugins.bukkit.org/) will work on Glowstone. Only plugins that use CraftBukkit or Minecraft code will not work, unless they are designed to fail gracefully. [Read more](https://github.com/SpaceManiac/Glowstone/wiki/Plugin-Compatibility).
+Most [Bukkit plugins](http://dev.bukkit.org/bukkit-plugins/) will work on Glowstone. Only plugins that use CraftBukkit or Minecraft code will not work, unless they are designed to fail gracefully. [Read more](https://github.com/SpaceManiac/Glowstone/wiki/Plugin-Compatibility).
