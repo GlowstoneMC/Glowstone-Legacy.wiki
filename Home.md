@@ -20,7 +20,7 @@ In the meantime, visit our IRC at `#glowstone` on `irc.esper.net`.
 ## Downloads
 * [Download](http://www.glowstone.net/downloads/)
 * [Changelog](https://github.com/GlowstoneMC/Glowstone/commits/master)
-* [Plugins](http://plugins.bukkit.org/)
+* [Plugins](http://dev.bukkit.org/bukkit-plugins/)
 
 ## Developers
 * [Contributing](https://github.com/GlowstoneMC/Glowstone/blob/master/CONTRIBUTING.md)
