@@ -58,7 +58,7 @@ chmod +x start.
 ```bash
 #!/bin/bash  
 cd "$( dirname "$0" )"  
-java -Xmx1536M -XX:MaxPermSize=128M -jar glowstone.jar -o true  
+java -Xmx1536M -XX:MaxPermSize=128M -jar glowstone.jar
 ```
 6. Open terminal and **type** (not enter) this command to give the script execute permissions:  
 ```bash
