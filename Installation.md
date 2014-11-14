@@ -16,7 +16,7 @@ If you drop it in your current server folder, it will automatically migrate most
 
 ```batch
 @echo off  
-java -Xmx1536M -XX:MaxPermSize=128M -jar glowstone.jar -o true
+java -Xmx1536M -XX:MaxPermSize=128M -jar glowstone.jar
 PAUSE
 ```
 
@@ -33,7 +33,7 @@ PAUSE
 #!/bin/sh  
 BINDIR=$(dirname "$(readlink -fn "$0")")  
 cd "$BINDIR"  
-java -Xmx1536M -XX:MaxPermSize=128M -jar glowstone.jar -o true
+java -Xmx1536M -XX:MaxPermSize=128M -jar glowstone.jar
 ```
 6. Open terminal, go to your Glowstone folder and enter this command to give the script execute permissions:  
 ```bash
@@ -58,7 +58,7 @@ chmod +x start.
 ```bash
 #!/bin/bash  
 cd "$( dirname "$0" )"  
-java -Xmx1536M -XX:MaxPermSize=128M -jar glowstone.jar -o true  
+java -Xmx1536M -XX:MaxPermSize=128M -jar glowstone.jar 
 ```
 6. Open terminal and **type** (not enter) this command to give the script execute permissions:  
 ```bash
