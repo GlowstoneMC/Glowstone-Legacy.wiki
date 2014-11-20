@@ -29,3 +29,36 @@ Exception in thread "main" java.lang.UnsupportedClassVersionError: net/glowstone
 ```
 
 This error means that you're running a Java version older than Java 7, and you'll need to update. On Windows and Linux, this should be fairly self-explanatory, but Mac OSX users may find that they've already upgraded Java. If you use Mac OSX, then you should follow [this excellent guide](https://gist.github.com/johan/10590467).
+
+##### java.lang.ClassNotFoundException: net.minecraft.server.<anything> or org.bukkit.craftbukkit.<anything>
+
+```
+17:25:12 [SEVERE] Could not load 'plugins/MassiveCore.jar' in folder 'plugins'
+org.bukkit.plugin.InvalidPluginException: java.lang.NoClassDefFoundError: net/minecraft/server/v1_7_R4/PlayerInventory
+        at org.bukkit.plugin.java.JavaPluginLoader.loadPlugin(JavaPluginLoader.java:131)
+        at org.bukkit.plugin.SimplePluginManager.loadPlugin(SimplePluginManager.java:328)
+        at org.bukkit.plugin.SimplePluginManager.loadPlugins(SimplePluginManager.java:251)
+        at net.glowstone.GlowServer.loadPlugins(GlowServer.java:561)
+        at net.glowstone.GlowServer.start(GlowServer.java:383)
+        at net.glowstone.GlowServer.main(GlowServer.java:91)
+Caused by: java.lang.NoClassDefFoundError: net/minecraft/server/v1_7_R4/PlayerInventory
+        at com.massivecraft.massivecore.MassiveCore.getMassiveCoreGsonBuilder(MassiveCore.java:85)
+        at com.massivecraft.massivecore.MassiveCore.<clinit>(MassiveCore.java:70)
+        at java.lang.Class.forName0(Native Method)
+        at java.lang.Class.forName(Class.java:270)
+        at org.bukkit.plugin.java.PluginClassLoader.<init>(PluginClassLoader.java:40)
+        at org.bukkit.plugin.java.JavaPluginLoader.loadPlugin(JavaPluginLoader.java:127)
+        ... 5 more
+Caused by: java.lang.ClassNotFoundException: net.minecraft.server.v1_7_R4.PlayerInventory
+        at org.bukkit.plugin.java.PluginClassLoader.findClass(PluginClassLoader.java:67)
+        at org.bukkit.plugin.java.PluginClassLoader.findClass(PluginClassLoader.java:62)
+        at java.lang.ClassLoader.loadClass(ClassLoader.java:425)
+        at java.lang.ClassLoader.loadClass(ClassLoader.java:358)
+        ... 11 more
+```
+
+This error is caused by plugins whose developers refused or were unable to use pure Bukkit classes when writing their plugins, and instead used CraftBukkit or internal Minecraft classes to achieve the functionality they needed.
+
+These plugins are often called "impure" plugins, and aren't technically Bukkit plugins at all. They will not work with Glowstone. You will have to ask the developer of the plugin to add Glowstone support, or fix the plugin yourself, if you're able to.
+
+You can find more information on the supported plugins [at this wiki page](https://github.com/GlowstoneMC/Glowstone/wiki/Plugin-Compatibility).
