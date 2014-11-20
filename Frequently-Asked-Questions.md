@@ -128,7 +128,7 @@ Caused by: java.lang.ClassNotFoundException: org.sqlite.JDBC
     ... 24 more
 ```
 
-By default, CraftBukkit (commonly known as Bukkit) included several libraries that made writing certain types of plugins slightly easier. Some of these libraries were JDBC drivers for things like MySQL or SQLite. 
+By default, Craftbukkit (commonly known as Bukkit) included several libraries that made writing certain types of plugins slightly easier. Some of these libraries were JDBC drivers for things like MySQL or SQLite. 
 
 To keep things lightweight, Glowstone does not include these libraries by default, so you'll have to install and set them up yourself. You can find more information on doing this [at this wiki page about it](https://github.com/GlowstoneMC/Glowstone/wiki/Library-Management).
 
