@@ -7,6 +7,7 @@ Using Glowstone:
 * [[Current Features]]
 * [[Plugin Compatibility]]
 * [[Library Management]]
+* [[Frequently Asked Questions]]
 
 Contributing:
 
