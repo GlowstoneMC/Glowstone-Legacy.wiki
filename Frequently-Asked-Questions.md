@@ -35,26 +35,6 @@ This error means that you're running a Java version older than Java 7, and you'l
 ```
 17:25:12 [SEVERE] Could not load 'plugins/MassiveCore.jar' in folder 'plugins'
 org.bukkit.plugin.InvalidPluginException: java.lang.NoClassDefFoundError: net/minecraft/server/v1_7_R4/PlayerInventory
-        at org.bukkit.plugin.java.JavaPluginLoader.loadPlugin(JavaPluginLoader.java:131)
-        at org.bukkit.plugin.SimplePluginManager.loadPlugin(SimplePluginManager.java:328)
-        at org.bukkit.plugin.SimplePluginManager.loadPlugins(SimplePluginManager.java:251)
-        at net.glowstone.GlowServer.loadPlugins(GlowServer.java:561)
-        at net.glowstone.GlowServer.start(GlowServer.java:383)
-        at net.glowstone.GlowServer.main(GlowServer.java:91)
-Caused by: java.lang.NoClassDefFoundError: net/minecraft/server/v1_7_R4/PlayerInventory
-        at com.massivecraft.massivecore.MassiveCore.getMassiveCoreGsonBuilder(MassiveCore.java:85)
-        at com.massivecraft.massivecore.MassiveCore.<clinit>(MassiveCore.java:70)
-        at java.lang.Class.forName0(Native Method)
-        at java.lang.Class.forName(Class.java:270)
-        at org.bukkit.plugin.java.PluginClassLoader.<init>(PluginClassLoader.java:40)
-        at org.bukkit.plugin.java.JavaPluginLoader.loadPlugin(JavaPluginLoader.java:127)
-        ... 5 more
-Caused by: java.lang.ClassNotFoundException: net.minecraft.server.v1_7_R4.PlayerInventory
-        at org.bukkit.plugin.java.PluginClassLoader.findClass(PluginClassLoader.java:67)
-        at org.bukkit.plugin.java.PluginClassLoader.findClass(PluginClassLoader.java:62)
-        at java.lang.ClassLoader.loadClass(ClassLoader.java:425)
-        at java.lang.ClassLoader.loadClass(ClassLoader.java:358)
-        ... 11 more
 ```
 
 This error is caused by plugins whose developers refused or were unable to use pure Bukkit classes when writing their plugins, and instead used CraftBukkit or internal Minecraft classes to achieve the functionality they needed.
@@ -80,50 +60,13 @@ There are currently ongoing efforts to bring a better default world generator to
 ##### A plugin that uses SQL or some other library doesn't work!
 
 ```
-2014/09/03 22:11:37 [SEVERE] Could not load 'plugins\SimpleSpawnLite-Core.jar' in folder 'plugins'
+[SEVERE] Could not load 'plugins\SimpleSpawnLite-Core.jar' in folder 'plugins'
 org.bukkit.plugin.InvalidPluginException: javax.persistence.PersistenceException: Problem loading Database Driver [org.sqlite.JDBC]: org.sqlite.JDBC
-    at org.bukkit.plugin.java.JavaPluginLoader.loadPlugin(JavaPluginLoader.java:131)
-    at org.bukkit.plugin.SimplePluginManager.loadPlugin(SimplePluginManager.java:328)
-    at org.bukkit.plugin.SimplePluginManager.loadPlugins(SimplePluginManager.java:251)
-    at net.glowstone.GlowServer.loadPlugins(GlowServer.java:434)
-    at net.glowstone.GlowServer.start(GlowServer.java:300)
-    at net.glowstone.GlowServer.main(GlowServer.java:127)
+    [...]
 Caused by: javax.persistence.PersistenceException: Problem loading Database Driver [org.sqlite.JDBC]: org.sqlite.JDBC
-    at com.avaje.ebeaninternal.server.lib.sql.DataSourcePool.initialise(DataSourcePool.java:234)
-    at com.avaje.ebeaninternal.server.lib.sql.DataSourcePool.<init>(DataSourcePool.java:208)
-    at com.avaje.ebeaninternal.server.lib.sql.DataSourceManager.getDataSource(DataSourceManager.java:210)
-    at com.avaje.ebeaninternal.server.lib.sql.DataSourceGlobalManager.getDataSource(DataSourceGlobalManager.java:63)
-    at com.avaje.ebeaninternal.server.core.DefaultServerFactory.getDataSourceFromConfig(DefaultServerFactory.java:427)
-    at com.avaje.ebeaninternal.server.core.DefaultServerFactory.setDataSource(DefaultServerFactory.java:388)
-    at com.avaje.ebeaninternal.server.core.DefaultServerFactory.createServer(DefaultServerFactory.java:168)
-    at com.avaje.ebeaninternal.server.core.DefaultServerFactory.createServer(DefaultServerFactory.java:64)
-    at com.avaje.ebean.EbeanServerFactory.create(EbeanServerFactory.java:78)
-    at org.bukkit.plugin.java.JavaPlugin.init(JavaPlugin.java:362)
-    at org.bukkit.plugin.java.PluginClassLoader.initialize(PluginClassLoader.java:104)
-    at org.bukkit.plugin.java.JavaPlugin.<init>(JavaPlugin.java:66)
-    at me.ellbristow.simplespawnlitecore.SimpleSpawnLiteCore.<init>(SimpleSpawnLiteCore.java:20)
-    at sun.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
-    at sun.reflect.NativeConstructorAccessorImpl.newInstance(Unknown Source)
-    at sun.reflect.DelegatingConstructorAccessorImpl.newInstance(Unknown Source)
-    at java.lang.reflect.Constructor.newInstance(Unknown Source)
-    at java.lang.Class.newInstance(Unknown Source)
-    at org.bukkit.plugin.java.PluginClassLoader.<init>(PluginClassLoader.java:52)
-    at org.bukkit.plugin.java.JavaPluginLoader.loadPlugin(JavaPluginLoader.java:127)
-    ... 5 more
+    [...]
 Caused by: java.lang.ClassNotFoundException: org.sqlite.JDBC
-    at java.net.URLClassLoader$1.run(Unknown Source)
-    at java.net.URLClassLoader$1.run(Unknown Source)
-    at java.security.AccessController.doPrivileged(Native Method)
-    at java.net.URLClassLoader.findClass(Unknown Source)
-    at java.lang.ClassLoader.loadClass(Unknown Source)
-    at sun.misc.Launcher$AppClassLoader.loadClass(Unknown Source)
-    at java.lang.ClassLoader.loadClass(Unknown Source)
-    at java.lang.Class.forName0(Native Method)
-    at java.lang.Class.forName(Unknown Source)
-    at com.avaje.ebeaninternal.api.ClassLoadContext.forName(ClassLoadContext.java:73)
-    at com.avaje.ebeaninternal.api.ClassUtil.forName(ClassUtil.java:53)
-    at com.avaje.ebeaninternal.server.lib.sql.DataSourcePool.initialise(DataSourcePool.java:232)
-    ... 24 more
+    [...]
 ```
 
 By default, Craftbukkit (commonly known as Bukkit) included several libraries that made writing certain types of plugins slightly easier. Some of these libraries were JDBC drivers for things like MySQL or SQLite. 
