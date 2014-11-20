@@ -30,7 +30,7 @@ Exception in thread "main" java.lang.UnsupportedClassVersionError: net/glowstone
 
 This error means that you're running a Java version older than Java 7, and you'll need to update. On Windows and Linux, this should be fairly self-explanatory, but Mac OSX users may find that they've already upgraded Java. If you use Mac OSX, then you should follow [this excellent guide](https://gist.github.com/johan/10590467).
 
-##### java.lang.ClassNotFoundException: net.minecraft.server.<anything> or org.bukkit.craftbukkit.<anything>
+##### java.lang.ClassNotFoundException: net.minecraft.server or org.bukkit.craftbukkit
 
 ```
 17:25:12 [SEVERE] Could not load 'plugins/MassiveCore.jar' in folder 'plugins'
