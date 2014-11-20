@@ -17,9 +17,7 @@ This error means that you've already got a server running on the port that you'v
 
 * If you're converting from Bukkit, make sure you've stopped the old Bukkit server, if you plan to use the same port.
 * Make sure you're not running more than one copy of Glowstone on the same port.
-* If you're sure the above two points are dealt with, you may check that you have no extra Java processes running.
-    * If you're on Windows, you should use the Task Manager's process list. On Windows 8, this will look something like [this](http://i.imgur.com/qWU4qVg.png).
-    * Please note that terminating all of your Java processes will close any Java applications you have running - including Minecraft and other running Minecraft servers.
+* Check that you have no extra Java processes running. If you're on Windows, use the [Task Manager](http://i.imgur.com/qWU4qVg.png). You might not want to kill some of them, such as the minecraft client.
 * If this still isn't working, please check whether you have an `ip` set in the `server` section of your `config/glowstone.yml` file.
     * If you do, please consider that most people will not need this entry - it's only useful for people running large servers with multiple network cards. In the majority of cases, you can simply remove this line from your file.
     * If you're convinced that you need it, it should contain only an IP address - usually of the form `a.b.c.d`, from `0.0.0.0` up to `255.255.255.255` for IPv4.
