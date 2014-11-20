@@ -1,0 +1,28 @@
+This is a list of questions that come up a lot. We hope to be able to provide answers to these oft-asked questions here. If you feel that we're missing a question, you can comment on [ticket #560](https://github.com/GlowstoneMC/Glowstone/issues/560).
+
+## Startup errors
+
+##### Failed to bind to address. Maybe it is already in use?
+
+```
+22:24:15 [SEVERE] Error during server startup.
+java.lang.RuntimeException: Failed to bind to address. Maybe it is already in use?
+        at net.glowstone.GlowServer.bind(GlowServer.java:438)
+        at net.glowstone.GlowServer.main(GlowServer.java:93)
+```
+
+This error means that you've already got a server running on the port that you've configured. 
+
+* If you're converting from Bukkit, make sure you've stopped the old Bukkit server, if you plan to use the same port.
+* Make sure you're not running more than one copy of Glowstone on the same port.
+* If you're sure the above two points are dealt with, you may check that you have no extra Java processes running.
+    * If you're on Windows, you should use the Task Manager's process list. On Windows 8, this will look something like [this](http://i.imgur.com/qWU4qVg.png).
+    * Please note that terminating all of your Java processes will close any Java applications you have running - including Minecraft and other running Minecraft servers.
+
+##### Unsupported major.minor version
+
+```
+Exception in thread "main" java.lang.UnsupportedClassVersionError: net/glowstone/GlowServer : Unsupported major.minor version 51.0
+```
+
+This error means that you're running a Java version older than Java 7, and you'll need to update. On Windows and Linux, this should be fairly self-explanatory, but Mac OSX users may find that they've already upgraded Java. If you use Mac OSX, then you should follow [this excellent guide](https://gist.github.com/johan/10590467).
