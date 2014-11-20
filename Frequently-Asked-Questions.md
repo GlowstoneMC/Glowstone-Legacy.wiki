@@ -81,4 +81,6 @@ There are currently ongoing efforts to bring a better default world generator to
 
 Glowstone is a completely custom server  software - that means that it does not use any of the Minecraft code. Craftbukkit (commonly known as Bukkit) heavily used internal Minecraft code for a lot of the things that it does.
 
-As Glowstone doesn't, and can't, use the relevant Minecraft code
+As Glowstone doesn't, and can't, use the relevant Minecraft code for anything it implements, all of the features you'd expect from a Minecraft server must be rewritten from scratch.
+
+As a result, Glowstone development is a little slow for some people's tastes, and leaves many new users somewhat confused. While we are working to be a complete Minecraft server replacement, these things take time, and so we encourage you to check out [this wiki page about current features](https://github.com/GlowstoneMC/Glowstone/wiki/Current-Features).
