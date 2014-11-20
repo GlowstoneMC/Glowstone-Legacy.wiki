@@ -65,7 +65,7 @@ You can find more information on the supported plugins [at this wiki page](https
 
 ## Bugs & features
 
-##### World generation is broken!
+##### World generation is [broken!](http://i.turt2live.com/4EZH.jpg)
 
 ![Standard Glowstone world generation screenshot](http://i.imgur.com/7BDPJWC.png)
 
@@ -76,3 +76,9 @@ As Glowstone doesn't, and can't, use the relevant Minecraft code, it does not ge
 You should be able to use any pure custom world generation plugin that supports Bukkit. As ever, you can get an idea of the plugins that are compatible [at this wiki page](https://github.com/GlowstoneMC/Glowstone/wiki/Plugin-Compatibility).
 
 There are currently ongoing efforts to bring a better default world generator to Glowstone. You can check in on these at [ticket #471](https://github.com/GlowstoneMC/Glowstone/pull/471).
+
+##### [Insert feature here] doesn't work!
+
+Glowstone is a completely custom server  software - that means that it does not use any of the Minecraft code. Craftbukkit (commonly known as Bukkit) heavily used internal Minecraft code for a lot of the things that it does.
+
+As Glowstone doesn't, and can't, use the relevant Minecraft code
