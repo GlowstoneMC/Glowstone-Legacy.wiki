@@ -77,6 +77,61 @@ You should be able to use any pure custom world generation plugin that supports 
 
 There are currently ongoing efforts to bring a better default world generator to Glowstone. You can check in on these at [ticket #471](https://github.com/GlowstoneMC/Glowstone/pull/471).
 
+##### A plugin that uses SQL or some other library doesn't work!
+
+```
+2014/09/03 22:11:37 [SEVERE] Could not load 'plugins\SimpleSpawnLite-Core.jar' in folder 'plugins'
+org.bukkit.plugin.InvalidPluginException: javax.persistence.PersistenceException: Problem loading Database Driver [org.sqlite.JDBC]: org.sqlite.JDBC
+    at org.bukkit.plugin.java.JavaPluginLoader.loadPlugin(JavaPluginLoader.java:131)
+    at org.bukkit.plugin.SimplePluginManager.loadPlugin(SimplePluginManager.java:328)
+    at org.bukkit.plugin.SimplePluginManager.loadPlugins(SimplePluginManager.java:251)
+    at net.glowstone.GlowServer.loadPlugins(GlowServer.java:434)
+    at net.glowstone.GlowServer.start(GlowServer.java:300)
+    at net.glowstone.GlowServer.main(GlowServer.java:127)
+Caused by: javax.persistence.PersistenceException: Problem loading Database Driver [org.sqlite.JDBC]: org.sqlite.JDBC
+    at com.avaje.ebeaninternal.server.lib.sql.DataSourcePool.initialise(DataSourcePool.java:234)
+    at com.avaje.ebeaninternal.server.lib.sql.DataSourcePool.<init>(DataSourcePool.java:208)
+    at com.avaje.ebeaninternal.server.lib.sql.DataSourceManager.getDataSource(DataSourceManager.java:210)
+    at com.avaje.ebeaninternal.server.lib.sql.DataSourceGlobalManager.getDataSource(DataSourceGlobalManager.java:63)
+    at com.avaje.ebeaninternal.server.core.DefaultServerFactory.getDataSourceFromConfig(DefaultServerFactory.java:427)
+    at com.avaje.ebeaninternal.server.core.DefaultServerFactory.setDataSource(DefaultServerFactory.java:388)
+    at com.avaje.ebeaninternal.server.core.DefaultServerFactory.createServer(DefaultServerFactory.java:168)
+    at com.avaje.ebeaninternal.server.core.DefaultServerFactory.createServer(DefaultServerFactory.java:64)
+    at com.avaje.ebean.EbeanServerFactory.create(EbeanServerFactory.java:78)
+    at org.bukkit.plugin.java.JavaPlugin.init(JavaPlugin.java:362)
+    at org.bukkit.plugin.java.PluginClassLoader.initialize(PluginClassLoader.java:104)
+    at org.bukkit.plugin.java.JavaPlugin.<init>(JavaPlugin.java:66)
+    at me.ellbristow.simplespawnlitecore.SimpleSpawnLiteCore.<init>(SimpleSpawnLiteCore.java:20)
+    at sun.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+    at sun.reflect.NativeConstructorAccessorImpl.newInstance(Unknown Source)
+    at sun.reflect.DelegatingConstructorAccessorImpl.newInstance(Unknown Source)
+    at java.lang.reflect.Constructor.newInstance(Unknown Source)
+    at java.lang.Class.newInstance(Unknown Source)
+    at org.bukkit.plugin.java.PluginClassLoader.<init>(PluginClassLoader.java:52)
+    at org.bukkit.plugin.java.JavaPluginLoader.loadPlugin(JavaPluginLoader.java:127)
+    ... 5 more
+Caused by: java.lang.ClassNotFoundException: org.sqlite.JDBC
+    at java.net.URLClassLoader$1.run(Unknown Source)
+    at java.net.URLClassLoader$1.run(Unknown Source)
+    at java.security.AccessController.doPrivileged(Native Method)
+    at java.net.URLClassLoader.findClass(Unknown Source)
+    at java.lang.ClassLoader.loadClass(Unknown Source)
+    at sun.misc.Launcher$AppClassLoader.loadClass(Unknown Source)
+    at java.lang.ClassLoader.loadClass(Unknown Source)
+    at java.lang.Class.forName0(Native Method)
+    at java.lang.Class.forName(Unknown Source)
+    at com.avaje.ebeaninternal.api.ClassLoadContext.forName(ClassLoadContext.java:73)
+    at com.avaje.ebeaninternal.api.ClassUtil.forName(ClassUtil.java:53)
+    at com.avaje.ebeaninternal.server.lib.sql.DataSourcePool.initialise(DataSourcePool.java:232)
+    ... 24 more
+```
+
+By default, CraftBukkit (commonly known as Bukkit) included several libraries that made writing certain types of plugins slightly easier. Some of these libraries were JDBC drivers for things like MySQL or SQLite. 
+
+To keep things lightweight, Glowstone does not include these libraries by default, so you'll have to install and set them up yourself. You can find more information on doing this [at this wiki page about it](https://github.com/GlowstoneMC/Glowstone/wiki/Library-Management).
+
+We are currently working on a better, more user-friendly way of doing this. You can follow those efforts over at [ticket #143](https://github.com/GlowstoneMC/Glowstone/issues/143).
+
 ##### [Insert feature here] doesn't work!
 
 Glowstone is a completely custom server  software - that means that it does not use any of the Minecraft code. Craftbukkit (commonly known as Bukkit) heavily used internal Minecraft code for a lot of the things that it does.
