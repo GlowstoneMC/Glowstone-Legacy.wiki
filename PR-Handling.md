@@ -39,7 +39,7 @@ This page describes the process used by Glowstone PR handlers and maintainers to
 ### In-depth Process Overview
 
 **Standard model for review**
-![review](http://i.turt2live.com/AfrG.png)
+![review](http://i.imgur.com/BUvBQN4.png)
 
 **Other states**
 - ![merge](http://i.turt2live.com/kFIJ.png) The pull request cannot be merged, the author should rebase the PR.
