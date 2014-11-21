@@ -9,7 +9,7 @@ If you've gone through this page and still can't find the answer to your questio
     - [Unsupported major.minor version](#unsupported-majorminor-version)
     - [java.lang.ClassNotFoundException: net.minecraft.server or org.bukkit.craftbukkit](#javalangclassnotfoundexception-netminecraftserver-or-orgbukkitcraftbukkit)
 - [Bugs & features](#bugs-&-features)
-    - [World generation is [broken!](http://i.turt2live.com/4EZH.jpg)](#world-generation-is-broken!httpiturt2livecom4ezhjpg)
+    - [World generation is broken!](#world-generation-is-broken!httpiturt2livecom4ezhjpg)
     - [A plugin that uses SQL or some other library doesn't work!](#a-plugin-that-uses-sql-or-some-other-library-doesnt-work!)
     - [[Insert feature here] doesn't work!](#insert-feature-here-doesnt-work!)
 
