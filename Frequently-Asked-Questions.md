@@ -77,7 +77,7 @@ We are currently working on a better, more user-friendly way of doing this. You 
 
 ### [Insert feature here] doesn't work!
 
-Glowstone is a completely custom server  software - that means that it does not use any of the Minecraft code. Craftbukkit (commonly known as Bukkit) heavily used internal Minecraft code for a lot of the things that it does.
+Glowstone is a completely custom server software - that means that it does not use any of the Minecraft code. Craftbukkit (commonly known as Bukkit) heavily used internal Minecraft code for a lot of the things that it does.
 
 As Glowstone doesn't, and can't, use the relevant Minecraft code for anything it implements, all of the features you'd expect from a Minecraft server must be rewritten from scratch.
 
