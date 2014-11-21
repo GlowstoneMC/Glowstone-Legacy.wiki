@@ -2,9 +2,9 @@ This is a list of questions that come up a lot. We hope to be able to provide an
 
 If you've gone through this page and still can't find the answer to your question, you may [create a new ticket](https://github.com/GlowstoneMC/Glowstone/issues/new) with your problem, or [join us on IRC](https://webchat.esper.net/?channels=glowstone) and talk to someone directly. If you decide to do the latter, please remember that people are busy and may take some time to respond.
 
-## Startup errors
+# Errors
 
-##### Failed to bind to address. Maybe it is already in use?
+### Failed to bind to address. Maybe it is already in use?
 
 ```
 22:24:15 [SEVERE] Error during server startup.
@@ -22,7 +22,7 @@ This error means that you've already got a server running on the port that you'v
     * If you do, please consider that most people will not need this entry - it's only useful for people running large servers with multiple network cards. In the majority of cases, you can simply remove this line from your file.
     * If you're convinced that you need it, it should contain only an IP address - usually of the form `a.b.c.d`, from `0.0.0.0` up to `255.255.255.255` for IPv4.
 
-##### Unsupported major.minor version
+### Unsupported major.minor version
 
 ```
 Exception in thread "main" java.lang.UnsupportedClassVersionError: net/glowstone/GlowServer : Unsupported major.minor version 51.0
@@ -30,7 +30,7 @@ Exception in thread "main" java.lang.UnsupportedClassVersionError: net/glowstone
 
 This error means that you're running a Java version older than Java 7, and you'll need to update. On Windows and Linux, this should be fairly self-explanatory, but Mac OSX users may find that they've already upgraded Java. If you use Mac OSX, then you should follow [this excellent guide](https://gist.github.com/johan/10590467).
 
-##### java.lang.ClassNotFoundException: net.minecraft.server or org.bukkit.craftbukkit
+### java.lang.ClassNotFoundException: net.minecraft.server or org.bukkit.craftbukkit
 
 ```
 17:25:12 [SEVERE] Could not load 'plugins/MassiveCore.jar' in folder 'plugins'
@@ -43,9 +43,9 @@ These plugins are often called "impure" plugins, and aren't technically Bukkit p
 
 You can find more information on the supported plugins [at this wiki page](https://github.com/GlowstoneMC/Glowstone/wiki/Plugin-Compatibility).
 
-## Bugs & features
+# Bugs & features
 
-##### World generation is [broken!](http://i.turt2live.com/4EZH.jpg)
+### World generation is [broken!](http://i.turt2live.com/4EZH.jpg)
 
 ![Standard Glowstone world generation screenshot](http://i.imgur.com/7BDPJWC.png)
 
@@ -57,7 +57,7 @@ You should be able to use any pure custom world generation plugin that supports 
 
 There are currently ongoing efforts to bring a better default world generator to Glowstone. You can check in on these at [ticket #471](https://github.com/GlowstoneMC/Glowstone/pull/471).
 
-##### A plugin that uses SQL or some other library doesn't work!
+### A plugin that uses SQL or some other library doesn't work!
 
 ```
 [SEVERE] Could not load 'plugins\SimpleSpawnLite-Core.jar' in folder 'plugins'
@@ -75,7 +75,7 @@ To keep things lightweight, Glowstone does not include these libraries by defaul
 
 We are currently working on a better, more user-friendly way of doing this. You can follow those efforts over at [ticket #143](https://github.com/GlowstoneMC/Glowstone/issues/143).
 
-##### [Insert feature here] doesn't work!
+### [Insert feature here] doesn't work!
 
 Glowstone is a completely custom server  software - that means that it does not use any of the Minecraft code. Craftbukkit (commonly known as Bukkit) heavily used internal Minecraft code for a lot of the things that it does.
 
