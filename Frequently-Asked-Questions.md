@@ -2,6 +2,17 @@ This is a list of questions that come up a lot. We hope to be able to provide an
 
 If you've gone through this page and still can't find the answer to your question, you may [create a new ticket](https://github.com/GlowstoneMC/Glowstone/issues/new) with your problem, or [join us on IRC](https://webchat.esper.net/?channels=glowstone) and talk to someone directly. If you decide to do the latter, please remember that people are busy and may take some time to respond.
 
+# Table of contents
+
+- [Errors](#errors)
+    - [Failed to bind to address. Maybe it is already in use?](#failed-to-bind-to-address-maybe-it-is-already-in-use)
+    - [Unsupported major.minor version](#unsupported-majorminor-version)
+    - [java.lang.ClassNotFoundException: net.minecraft.server or org.bukkit.craftbukkit](#javalangclassnotfoundexception-netminecraftserver-or-orgbukkitcraftbukkit)
+- [Bugs & features](#bugs-&-features)
+    - [World generation is [broken!](http://i.turt2live.com/4EZH.jpg)](#world-generation-is-broken!httpiturt2livecom4ezhjpg)
+    - [A plugin that uses SQL or some other library doesn't work!](#a-plugin-that-uses-sql-or-some-other-library-doesnt-work!)
+    - [[Insert feature here] doesn't work!](#insert-feature-here-doesnt-work!)
+
 # Errors
 
 ### Failed to bind to address. Maybe it is already in use?
