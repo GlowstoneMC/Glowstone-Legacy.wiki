@@ -28,6 +28,8 @@ This page describes the process used by Glowstone PR handlers and maintainers to
 * If a PR is determined to be making a change which is not desirable, and the submitter does not wish to change direction, it is closed.
     * WIP PRs that are inactive for longer than 2 months will be closed.
     * Handlers will do their best to remind authors about updating PRs.
+    * If an author plans to go missing, or cannot update their PR right away, they should mention that. Suitable comments include "I'll update this in a few days" or "When I get back from vacation". Non-suitable comments are "Will do, thanks!" or "When I have time". 
+    * If an author has provided an update as to when they'll be providing some kind of update to their PR, the reviewer may consider starting the timer for closure after the mentioned time (ie: 1 week after they said "I'm busy this week, but should have time next week").
 * If multiple people have contributed code to the PR, those other than the commit author should be @ credited in the commit message.
 * Assignment of a PR to a handler can change after it is first assigned.
 * PRs can re-enter WIP status after being opened.
