@@ -4,14 +4,14 @@ If you've gone through this page and still can't find the answer to your questio
 
 # Table of contents
 
-- [Errors](#errors)
-    - [Failed to bind to address. Maybe it is already in use?](#failed-to-bind-to-address-maybe-it-is-already-in-use)
-    - [Unsupported major.minor version](#unsupported-majorminor-version)
-    - [java.lang.ClassNotFoundException: net.minecraft.server or org.bukkit.craftbukkit](#javalangclassnotfoundexception-netminecraftserver-or-orgbukkitcraftbukkit)
-- [Bugs & features](#bugs-&-features)
-    - [World generation is broken!](#world-generation-is-broken!httpiturt2livecom4ezhjpg)
-    - [A plugin that uses SQL or some other library doesn't work!](#a-plugin-that-uses-sql-or-some-other-library-doesnt-work!)
-    - [[Insert feature here] doesn't work!](#insert-feature-here-doesnt-work!)
+1. [Errors](#errors)
+    1. [Failed to bind to address. Maybe it is already in use?](#failed-to-bind-to-address-maybe-it-is-already-in-use)
+    1. [Unsupported major.minor version](#unsupported-majorminor-version)
+    1. [java.lang.ClassNotFoundException: net.minecraft.server or org.bukkit.craftbukkit](#javalangclassnotfoundexception-netminecraftserver-or-orgbukkitcraftbukkit)
+1. [Bugs & features](#bugs-&-features)
+    1. [World generation is broken!](#world-generation-is-broken!httpiturt2livecom4ezhjpg)
+    1. [A plugin that uses SQL or some other library doesn't work!](#a-plugin-that-uses-sql-or-some-other-library-doesnt-work!)
+    1. [[Insert feature here] doesn't work!](#insert-feature-here-doesnt-work!)
 
 # Errors
 
