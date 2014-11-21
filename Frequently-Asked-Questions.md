@@ -4,6 +4,8 @@ If you've gone through this page and still can't find the answer to your questio
 
 # Table of contents
 
+* [Legal stuff](s#legal-stuff)
+    1. [If I use Glowstone, do I still have to follow the EULA?](#if-i-use-glowstone-do-i-still-have-to-follow-the-eula)
 * [Errors](#errors)
     1. [Failed to bind to address. Maybe it is already in use?](#failed-to-bind-to-address-maybe-it-is-already-in-use)
     1. [Unsupported major.minor version](#unsupported-majorminor-version)
