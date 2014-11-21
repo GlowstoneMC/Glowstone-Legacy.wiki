@@ -13,6 +13,18 @@ If you've gone through this page and still can't find the answer to your questio
     1. [A plugin that uses SQL or some other library doesn't work!](#a-plugin-that-uses-sql-or-some-other-library-doesnt-work!)
     1. [[Insert feature here] doesn't work!](#insert-feature-here-doesnt-work!)
 
+# Legal stuff
+
+### If I use Glowstone, do I still have to follow [the EULA](https://account.mojang.com/documents/minecraft_eula)?
+
+**Disclaimer**: We are not lawyers, we're programmers. If you're seriously considering contesting the EULA, please seek one out. Please use the information pertaining to this question as a guideline, rather than a basis for your legal arguments in court.
+
+Simply put: **Yes, of course!**
+
+Glowstone is a Minecraft server - that is to say, it implements the Minecraft protocol, is designed to work with Minecraft clients, and allows users to play Minecraft with other users. Anyone that plays Minecraft in any capacity or runs a service that works with Minecraft players is required to follow the [Minecraft EULA](https://account.mojang.com/documents/minecraft_eula).
+
+If you feel that this is incorrect, we suggest that you seek professional legal consul before inadvertently breaking the EULA.
+
 # Errors
 
 ### Failed to bind to address. Maybe it is already in use?
