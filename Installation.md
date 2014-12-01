@@ -47,7 +47,7 @@ If you drop it in your current server folder, it will automatically migrate most
     ./start.sh
     ```
 
-### Mac OS
+### Mac OSX
 **Video Instructions: https://www.youtube.com/watch?v=eriTkJiYsYg**
 
 1. Install Java 7 or higher if you don't have it already from [here](https://www.java.com/en/download/). (verify Java is installed by running 'java -version' (without the quotes) in the Terminal.)
