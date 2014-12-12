@@ -6,7 +6,7 @@ This page documents code style guidelines. For general contributing guidelines, 
 * No CRLF line endings, only LF is allowed.
  * For Windows-based machines, you can configure Git to do this for your by running `git config --global core.autocrlf true`.
  * If you're running a Linux or Mac OSX, you should run `git config --global core.autocrlf input` instead.
- * For more information about line feeds. See this [this article](http://adaptivepatchwork.com/2012/03/01/mind-the-end-of-your-line/).
+ * For more information about line feeds. See [this article](http://adaptivepatchwork.com/2012/03/01/mind-the-end-of-your-line/).
 * No 80 character line limit or 'weird' midstatement newlines.
 * Avoid nested code structures.
 * All files must end with a new line.
