@@ -80,7 +80,7 @@ As Glowstone doesn't, and can't, use the relevant Minecraft code, it does not ge
 
 You should be able to use any pure custom world generation plugin that supports Bukkit. As ever, you can get an idea of the plugins that are compatible [at this wiki page](https://github.com/GlowstoneMC/Glowstone/wiki/Plugin-Compatibility).
 
-There are currently ongoing efforts to bring a better default world generator to Glowstone. You can check in on these at [ticket #471](https://github.com/GlowstoneMC/Glowstone/pull/471).
+There are currently ongoing efforts to bring a better default world generator to Glowstone. You can check in on these at [ticket #580](https://github.com/GlowstoneMC/Glowstone/pull/580).
 
 ### A plugin that uses SQL or some other library doesn't work!
 
