@@ -97,4 +97,4 @@ Extra services which Glowstone can optionally provide.
 Used to control mob spawn limits. Currently not implemented.
 
 ## database
-Used to control the database engine used by some plugins. See [[Library Management]] to enable MySQL/Sqlite.
+Used to control the database engine used by some plugins. Glowstone now includes MySQL/SQLite by default.
