@@ -27,7 +27,7 @@ Files:
 * [log4j-core-2.0-rc2.jar](https://libraries.minecraft.net/org/apache/logging/log4j/log4j-core/2.0-rc2/log4j-core-2.0-rc2.jar)
 * [log4j-api-2.0-rc2.jar](https://libraries.minecraft.net/org/apache/logging/log4j/log4j-api/2.0-rc2/log4j-api-2.0-rc2.jar)
 
-Commandline:
+Start Script:
 
 ```
 java -cp glowstone.jar:log4j-core-2.0-rc2.jar:log4j-api-2.0-rc2.jar net.glowstone.GlowServer
