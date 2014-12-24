@@ -22,6 +22,8 @@ An important part of Glowstone is compatibility. Make sure you [test plugins](ht
 
 In addition to finding plugin compatibility errors, we need people to find bugs within Glowstone itself. If you find any bugs, make sure to [post a bug report](https://github.com/GlowstoneMC/Glowstone/issues/new).
 
+Make sure you [follow the guidelines](https://github.com/GlowstoneMC/Glowstone/wiki/Opening-Tickets) when opening an issue.
+
 Make sure you include your environment details, like your OS, Java version, and Glowstone version. Be sure that the problem is with Glowstone and not a plugin.  
 If there is a server error, make sure to [paste](https://gist.github.com/) that too.  
 Remember that the issue tracker is for server bugs and errors, not for asking for help or information about Glowstone. You can do that on the [forums](https://forums.glowstone.net/).
