@@ -75,9 +75,11 @@ If you drop it in your current server folder, it will automatically migrate most
 8. Double click the start.command file to start the server.
 
 ## After thoughts
-If you can't access your server from your IP, make sure you have port forwarded or used a UPnP port mapper to allow incoming connections to your server. For server issues, [create an issue](https://github.com/GlowstoneMC/Glowstone/wiki/Opening-Tickets) on Github.
+If you can't access your server from your IP, make sure you have port forwarded or used a UPnP port mapper to allow incoming connections to your server.  
+For server issues, [create an issue](https://github.com/GlowstoneMC/Glowstone/wiki/Opening-Tickets) on Github.  
+If you have any trouble setting up, we would be happy to help you on the [forums](https://forums.glowstone.net/).
 
 By default, all configuration files are in the config folder of your Glowstone directory.
 
 ## Plugins
-Most [Bukkit plugins](http://dev.bukkit.org/bukkit-plugins/) will work on Glowstone. Only plugins that use CraftBukkit or Minecraft code will not work, unless they are designed to fail gracefully. [Read more](https://github.com/SpaceManiac/Glowstone/wiki/Plugin-Compatibility).
+Most [Bukkit plugins](http://dev.bukkit.org/bukkit-plugins/) will work on Glowstone. Only plugins that use CraftBukkit or Minecraft code will not work, unless they are designed to fail gracefully. [Read more](https://github.com/GlowstoneMC/Glowstone/wiki/Plugin-Compatibility).
