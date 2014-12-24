@@ -1,5 +1,6 @@
 This page documents code style guidelines. For general contributing guidelines, see [CONTRIBUTING.md](https://github.com/SpaceManiac/Glowstone/blob/master/CONTRIBUTING.md).
 
+# Code Guidelines
 * Generally, follow [Oracle](http://www.oracle.com/technetwork/java/javase/documentation/codeconvtoc-136057.html)'s formatting standards ([alt link](http://www.oracle.com/technetwork/java/codeconventions-150003.pdf)).
 * The indentation should solely consist of 4 spaces instead of tabs.
 * No trailing whitespaces for code lines, comments or configuration files.
@@ -12,13 +13,14 @@ This page documents code style guidelines. For general contributing guidelines, 
 * All files must end with a new line.
 * Use import * if you import 4 or more classes from the same package.
 
-Javadoc guidelines (not completely strict):
+# Javadoc Guidelines
 * `@Override` methods should not have docs. They inherit their parent's docs.
 * Public and protected methods on public classes should have docs.
 * Private methods should have docs when their function is non-obvious.
 * Public classes except protocol internals should have docs.
 * Fields on classes that are not simple data structures should have docs.
-* When in doubt, docs.
 
-Weird specifics:
+Basically, when in doubt, docs.
+
+# Weird Specifics
 * In the message codecs, each read from the buffer should be assigned to a variable before the message is constructed. Avoid constructs like `return new XMessage(buffer.readInt());`
