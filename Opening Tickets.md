@@ -33,7 +33,7 @@ If you find anything new with the bug, make sure to post a new comment.
 
 If you realize the bug was caused by your humanity, you can close the issue, but make sure that you fully describe what you did wrong, because more often than not, others will make the same mistakes as you.
 
-If you see a purple circle, that means someone coded something to fix your bug. It will link to the commit, which shows the changes the developer did to fix the bug. If your problem is still not fixed, reopen the issue, and fill us in with the details.
+If you see something about a commit, that means someone coded something to fix your bug. It will link to the commit, which shows the changes the developer did to fix the bug. If your problem is still not fixed, reopen the issue, and fill us in with the details.
 
 ## Requesting a new feature
 
