@@ -11,6 +11,7 @@ Using Glowstone:
 
 Contributing:
 
+* [[How to Help]]
 * [[Opening Tickets]]
 * [[PR Handling]]
 * [[Code Style]]
