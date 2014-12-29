@@ -16,7 +16,7 @@ If you drop it in your current server folder, it will automatically migrate most
 
     ```batch
     @echo off  
-    java -Xmx1536M -XX:MaxPermSize=128M -jar glowstone.jar -o true
+    java -Xmx1536M -jar glowstone.jar
     PAUSE
     ```
 
