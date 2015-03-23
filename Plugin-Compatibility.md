@@ -1,3 +1,5 @@
+**Please note:** This wiki page is on the official Glowstone wiki. If you got here from another project or fork (such as Dragonet), please note that it applies only to the official version of Glowstone and that we don't provide support or compatibility claims for any other projects.
+
 We're now managing the list of compatible plugins in a spreadsheet, to make contributions easier.
 
 **[Link to the plugin compatibility list itself](http://goo.gl/JH5wwQ)**
